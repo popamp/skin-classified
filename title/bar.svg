@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="14" viewBox="0 0 280 14">
+<defs>
+<linearGradient id="titlebar-p3" gradientUnits="userSpaceOnUse" x1="-1.22" y1="5.31" x2="0.61" y2="-2.67"><stop offset="0.000" stop-color="#a49d93" /><stop offset="1.000" stop-color="#c3baaf" /></linearGradient>
+
+<linearGradient id="titlebar-p6" gradientUnits="userSpaceOnUse" x1="1.78" y1="-0.84" x2="9.91" y2="-4.67"><stop offset="0.000" stop-color="#625d55" /><stop offset="1.000" stop-color="#79746a" /></linearGradient>
+
+<linearGradient id="titlebar-p13" gradientUnits="userSpaceOnUse" x1="0.00" y1="0.00" x2="0.00" y2="15.00"><stop class="tone-331-stop" offset="0.000" stop-color="#4f4f5a" /><stop class="tone-331-stop" offset="0.067" stop-color="#4f4f5a" /><stop class="tone-580-stop" offset="0.067" stop-color="#8a8a9e" /><stop class="tone-580-stop" offset="0.133" stop-color="#8a8a9e" /><stop class="tone-214-stop" offset="0.133" stop-color="#33333a" /><stop class="tone-214-stop" offset="0.367" stop-color="#33333a" /><stop class="tone-251-stop" offset="0.733" stop-color="#3c3c44" /><stop class="tone-294-stop" offset="0.733" stop-color="#464650" /><stop class="tone-294-stop" offset="0.867" stop-color="#464650" /><stop class="tone-151-stop" offset="0.867" stop-color="#242429" /><stop class="tone-153-stop" offset="1.000" stop-color="#24242a" /></linearGradient>
+
+<linearGradient id="titlebar-p14" gradientUnits="userSpaceOnUse" x1="0.00" y1="0.00" x2="0.00" y2="15.00"><stop class="tone-314-stop" offset="0.000" stop-color="#4a4a56" /><stop class="tone-347-stop" offset="1.000" stop-color="#52525f" /></linearGradient>
+
+<linearGradient id="titlebar-p16" gradientUnits="userSpaceOnUse" x1="0.00" y1="1.00" x2="0.00" y2="15.00"><stop class="tone-559-stop" offset="0.000" stop-color="#858598" /><stop class="tone-588-stop" offset="1.000" stop-color="#8c8ca0" /></linearGradient>
+
+<linearGradient id="titlebar-p18" gradientUnits="userSpaceOnUse" x1="0.00" y1="2.00" x2="0.00" y2="15.00"><stop class="tone-173-stop" offset="0.000" stop-color="#29292f" /><stop class="tone-231b-stop" offset="1.000" stop-color="#37373f" /></linearGradient>
+
+<linearGradient id="titlebar-p26" gradientUnits="userSpaceOnUse" x1="0.00" y1="15.00" x2="0.00" y2="29.00"><stop class="tone-331-stop" offset="0.000" stop-color="#4f4f5a" /><stop class="tone-331-stop" offset="0.071" stop-color="#4f4f5a" /><stop class="tone-580-stop" offset="0.071" stop-color="#8a8a9e" /><stop class="tone-580-stop" offset="0.143" stop-color="#8a8a9e" /><stop class="tone-214-stop" offset="0.143" stop-color="#33333a" /><stop class="tone-214-stop" offset="0.393" stop-color="#33333a" /><stop class="tone-251-stop" offset="0.786" stop-color="#3c3c44" /><stop class="tone-294-stop" offset="0.786" stop-color="#464650" /><stop class="tone-294-stop" offset="0.929" stop-color="#464650" /><stop class="tone-151-stop" offset="0.929" stop-color="#242429" /><stop class="tone-151-stop" offset="1.000" stop-color="#242429" /></linearGradient>
+
+<linearGradient id="titlebar-p27" gradientUnits="userSpaceOnUse" x1="0.00" y1="15.00" x2="0.00" y2="29.00"><stop class="tone-312-stop" offset="0.000" stop-color="#4a4a55" /><stop class="tone-347-stop" offset="1.000" stop-color="#52525f" /></linearGradient>
+
+<clipPath id="title-bar-c0"><rect x="0" y="0" width="3" height="14" /></clipPath>
+<linearGradient id="titlebar-p29" gradientUnits="userSpaceOnUse" x1="0.00" y1="16.00" x2="0.00" y2="29.00"><stop class="tone-557-stop" offset="0.000" stop-color="#858597" /><stop class="tone-588-stop" offset="1.000" stop-color="#8c8ca0" /></linearGradient>
+
+<linearGradient id="titlebar-p31" gradientUnits="userSpaceOnUse" x1="0.00" y1="17.00" x2="0.00" y2="29.00"><stop class="tone-173-stop" offset="0.000" stop-color="#29292f" /><stop class="tone-229-stop" offset="1.000" stop-color="#37373e" /></linearGradient>
+
+<linearGradient id="titlebar-p38" gradientUnits="userSpaceOnUse" x1="0.00" y1="29.00" x2="0.00" y2="42.00"><stop offset="0.000" stop-color="#000000" /><stop offset="0.077" stop-color="#000000" /><stop class="tone-614-stop" offset="0.077" stop-color="#9292a7" /><stop class="tone-614-stop" offset="0.154" stop-color="#9292a7" /><stop class="tone-271-stop" offset="0.154" stop-color="#40404a" /><stop class="tone-271-stop" offset="0.231" stop-color="#40404a" /><stop class="tone-316-stop" offset="0.231" stop-color="#4b4b56" /><stop class="tone-276-stop" offset="0.885" stop-color="#42424b" /><stop class="tone-241-stop" offset="1.000" stop-color="#393942" /></linearGradient>
+
+<linearGradient id="titlebar-p39" gradientUnits="userSpaceOnUse" x1="0.00" y1="30.00" x2="0.00" y2="42.00"><stop class="tone-337-stop" offset="0.000" stop-color="#50505c" /><stop class="tone-324-stop" offset="1.000" stop-color="#4d4d58" /></linearGradient>
+
+<linearGradient id="titlebar-p41" gradientUnits="userSpaceOnUse" x1="0.00" y1="30.00" x2="0.00" y2="42.00"><stop class="tone-578-stop" offset="0.000" stop-color="#8a8a9d" /><stop class="tone-563-stop" offset="1.000" stop-color="#868699" /></linearGradient>
+
+<clipPath id="title-bar-c1"><rect x="5" y="0" width="3" height="14" /></clipPath>
+<linearGradient id="titlebar-p15" gradientUnits="userSpaceOnUse" x1="0.00" y1="1.00" x2="0.00" y2="15.00"><stop class="tone-71-stop" offset="0.000" stop-color="#111113" /><stop class="tone-106-stop" offset="1.000" stop-color="#19191d" /></linearGradient>
+
+<linearGradient id="titlebar-p17" gradientUnits="userSpaceOnUse" x1="0.00" y1="2.00" x2="0.00" y2="15.00"><stop class="tone-75-stop" offset="0.000" stop-color="#121214" /><stop class="tone-108-stop" offset="1.000" stop-color="#1a1a1d" /></linearGradient>
+
+<linearGradient id="titlebar-p19" gradientUnits="userSpaceOnUse" x1="0.00" y1="2.00" x2="0.00" y2="15.00"><stop offset="0.000" stop-color="#080804" /><stop class="tone-159b-stop" offset="1.000" stop-color="#27272a" /></linearGradient>
+
+<linearGradient id="titlebar-p25" gradientUnits="userSpaceOnUse" x1="122.05" y1="-138.76" x2="128.31" y2="-145.87"><stop offset="0.000" stop-color="#948d85" /><stop offset="1.000" stop-color="#c7beb4" /></linearGradient>
+
+<linearGradient id="titlebar-p28" gradientUnits="userSpaceOnUse" x1="0.00" y1="16.00" x2="0.00" y2="29.00"><stop class="tone-67-stop" offset="0.000" stop-color="#101012" /><stop class="tone-104-stop" offset="1.000" stop-color="#19191c" /></linearGradient>
+
+<clipPath id="title-bar-c2"><rect x="10" y="0" width="2" height="14" /></clipPath>
+<linearGradient id="titlebar-p30" gradientUnits="userSpaceOnUse" x1="0.00" y1="17.00" x2="0.00" y2="29.00"><stop class="tone-75-stop" offset="0.000" stop-color="#121214" /><stop class="tone-104-stop" offset="1.000" stop-color="#19191c" /></linearGradient>
+
+<linearGradient id="titlebar-p37" gradientUnits="userSpaceOnUse" x1="279.07" y1="-48.65" x2="286.89" y2="-50.01"><stop offset="0.000" stop-color="#5f5b53" /><stop offset="1.000" stop-color="#716c65" /></linearGradient>
+
+<linearGradient id="titlebar-p40" gradientUnits="userSpaceOnUse" x1="0.00" y1="30.00" x2="0.00" y2="42.00"><stop class="tone-106-stop" offset="0.000" stop-color="#19191d" /><stop class="tone-90-stop" offset="1.000" stop-color="#151519" /></linearGradient>
+
+<linearGradient id="titlebar-p42" gradientUnits="userSpaceOnUse" x1="0.00" y1="31.00" x2="0.00" y2="42.00"><stop class="tone-106-stop" offset="0.000" stop-color="#19191d" /><stop class="tone-92-stop" offset="1.000" stop-color="#161619" /></linearGradient>
+
+<clipPath id="title-bar-c3"><rect x="14" y="0" width="2" height="14" /></clipPath>
+<clipPath id="title-bar-c4"><rect x="18" y="0" width="1" height="14" /></clipPath>
+<linearGradient id="titlebar-p20" gradientUnits="userSpaceOnUse" x1="0.00" y1="5.00" x2="0.00" y2="11.00"><stop offset="0.000" stop-color="#d3b069" /><stop offset="0.167" stop-color="#d3b069" /><stop offset="0.167" stop-color="#ffffac" /><stop offset="0.333" stop-color="#ffffac" /><stop offset="0.333" stop-color="#2b2415" /><stop offset="0.500" stop-color="#2b2415" /><stop offset="0.500" stop-color="#7c673e" /><stop offset="0.667" stop-color="#7c673e" /><stop offset="0.667" stop-color="#d3b069" /><stop offset="0.833" stop-color="#d3b069" /><stop class="tone-145-stop" offset="0.833" stop-color="#232327" /><stop class="tone-145-stop" offset="1.000" stop-color="#232327" /></linearGradient>
+
+<clipPath id="title-bar-c5"><rect x="21" y="0" width="1" height="14" /></clipPath>
+<clipPath id="title-bar-c6"><rect x="24" y="0" width="1" height="14" /></clipPath>
+<linearGradient id="titlebar-p32" gradientUnits="userSpaceOnUse" x1="0.00" y1="20.00" x2="0.00" y2="26.00"><stop offset="0.000" stop-color="#74613a" /><stop offset="0.167" stop-color="#74613a" /><stop offset="0.167" stop-color="#d7b36b" /><stop offset="0.333" stop-color="#d7b36b" /><stop offset="0.333" stop-color="#0a0805" /><stop offset="0.500" stop-color="#0a0805" /><stop offset="0.500" stop-color="#322a19" /><stop offset="0.667" stop-color="#322a19" /><stop offset="0.667" stop-color="#74613a" /><stop offset="0.833" stop-color="#74613a" /><stop class="tone-145-stop" offset="0.833" stop-color="#232327" /><stop class="tone-145-stop" offset="1.000" stop-color="#232327" /></linearGradient>
+
+<clipPath id="title-bar-c7"><rect x="27" y="0" width="1" height="14" /></clipPath>
+</defs>
+<!-- bars.title left -->
+<g clip-path="url(#title-bar-c0)"><g transform="translate(-27 0)"><rect x="0" y="0" width="27" height="44" fill="#000000" />
+<rect x="10" y="1" width="7" height="7" fill="url(#titlebar-p3)" transform="translate(9 0)" />
+<rect x="10" y="10" width="7" height="7" fill="url(#titlebar-p6)" transform="translate(9 0)" />
+<rect x="27" y="0" width="275" height="15" fill="url(#titlebar-p13)" />
+<rect x="27" y="0" width="1" height="15" fill="url(#titlebar-p14)" />
+<rect x="28" y="1" width="1" height="14" fill="url(#titlebar-p16)" />
+<rect x="29" y="2" width="1" height="13" fill="url(#titlebar-p18)" />
+<rect x="27" y="15" width="275" height="14" fill="url(#titlebar-p26)" />
+<rect x="27" y="15" width="1" height="14" fill="url(#titlebar-p27)" />
+</g></g>
+<!-- bars.title left -->
+<g clip-path="url(#title-bar-c1)"><g transform="translate(-22 -15)"><rect x="0" y="0" width="27" height="44" fill="#000000" />
+<rect x="10" y="10" width="7" height="7" fill="url(#titlebar-p6)" transform="translate(9 0)" />
+<rect x="27" y="0" width="275" height="15" fill="url(#titlebar-p13)" />
+<rect x="27" y="0" width="1" height="15" fill="url(#titlebar-p14)" />
+<rect x="28" y="1" width="1" height="14" fill="url(#titlebar-p16)" />
+<rect x="29" y="2" width="1" height="13" fill="url(#titlebar-p18)" />
+<rect x="27" y="15" width="275" height="14" fill="url(#titlebar-p26)" />
+<rect x="27" y="15" width="1" height="14" fill="url(#titlebar-p27)" />
+<rect x="28" y="16" width="1" height="13" fill="url(#titlebar-p29)" />
+<rect x="29" y="17" width="1" height="12" fill="url(#titlebar-p31)" />
+<rect x="27" y="29" width="275" height="13" fill="url(#titlebar-p38)" />
+<rect x="27" y="29" width="1" height="13" fill="url(#titlebar-p39)" />
+<rect x="28" y="30" width="1" height="12" fill="url(#titlebar-p41)" />
+</g></g>
+<!-- bars.title right -->
+<g clip-path="url(#title-bar-c2)"><g transform="translate(-290 0)"><rect x="27" y="0" width="275" height="15" fill="url(#titlebar-p13)" />
+<rect x="301" y="0" width="1" height="15" fill="url(#titlebar-p15)" />
+<rect x="300" y="1" width="1" height="14" fill="url(#titlebar-p17)" />
+<rect x="299" y="2" width="1" height="13" fill="url(#titlebar-p19)" />
+<rect x="291" y="3" width="10" height="9" fill="#000000" />
+<rect x="292" y="4" width="8" height="7" fill="url(#titlebar-p25)" />
+<path d="M1.4 1.4L5.6 5.6M5.6 1.4L1.4 5.6" fill="none" stroke="#000000" stroke-width="1.2" transform="translate(292 4)" />
+<rect x="27" y="15" width="275" height="14" fill="url(#titlebar-p26)" />
+<rect x="301" y="15" width="1" height="14" fill="url(#titlebar-p28)" />
+</g></g>
+<!-- bars.title right -->
+<g clip-path="url(#title-bar-c3)"><g transform="translate(-286 -15)"><rect x="27" y="0" width="275" height="15" fill="url(#titlebar-p13)" />
+<rect x="301" y="0" width="1" height="15" fill="url(#titlebar-p15)" />
+<rect x="300" y="1" width="1" height="14" fill="url(#titlebar-p17)" />
+<rect x="299" y="2" width="1" height="13" fill="url(#titlebar-p19)" />
+<rect x="27" y="15" width="275" height="14" fill="url(#titlebar-p26)" />
+<rect x="301" y="15" width="1" height="14" fill="url(#titlebar-p28)" />
+<rect x="300" y="16" width="1" height="13" fill="url(#titlebar-p30)" />
+<rect x="299" y="17" width="1" height="12" fill="#0d0d09" />
+<rect x="291" y="18" width="10" height="9" fill="#000000" />
+<rect x="292" y="19" width="8" height="7" fill="url(#titlebar-p37)" />
+<path d="M1.4 1.4L5.6 5.6M5.6 1.4L1.4 5.6" fill="none" stroke="#000000" stroke-width="1.2" transform="translate(292 19)" />
+<rect x="27" y="29" width="275" height="13" fill="url(#titlebar-p38)" />
+<rect x="301" y="29" width="1" height="13" fill="url(#titlebar-p40)" />
+<rect x="300" y="30" width="1" height="12" fill="url(#titlebar-p42)" />
+</g></g>
+<!-- bars.title left_buttons; bars.title title_left; bars.title title_back; bars.title title_right; bars.title right_buttons -->
+<g clip-path="url(#title-bar-c4)"><g transform="translate(-12 0)"><rect x="27" y="0" width="275" height="15" fill="url(#titlebar-p13)" />
+<rect x="28" y="1" width="1" height="14" fill="url(#titlebar-p16)" />
+<rect x="29" y="2" width="1" height="13" fill="url(#titlebar-p18)" />
+<rect x="32" y="3" width="10" height="9" fill="#000000" />
+<rect x="27" y="15" width="275" height="14" fill="url(#titlebar-p26)" />
+</g></g>
+<!-- bars.title left_fill; bars.title right_fill -->
+<g clip-path="url(#title-bar-c5)"><g transform="translate(-25 0)"><rect x="27" y="0" width="275" height="15" fill="url(#titlebar-p13)" />
+<rect x="46" y="5" width="93" height="6" fill="url(#titlebar-p20)" />
+<rect x="27" y="15" width="275" height="14" fill="url(#titlebar-p26)" />
+</g></g>
+<!-- bars.title left_buttons; bars.title title_left; bars.title title_back; bars.title title_right; bars.title right_buttons -->
+<g clip-path="url(#title-bar-c6)"><g transform="translate(-6 -15)"><rect x="27" y="0" width="275" height="15" fill="url(#titlebar-p13)" />
+<rect x="28" y="1" width="1" height="14" fill="url(#titlebar-p16)" />
+<rect x="29" y="2" width="1" height="13" fill="url(#titlebar-p18)" />
+<rect x="27" y="15" width="275" height="14" fill="url(#titlebar-p26)" />
+<rect x="28" y="16" width="1" height="13" fill="url(#titlebar-p29)" />
+<rect x="29" y="17" width="1" height="12" fill="url(#titlebar-p31)" />
+<rect x="32" y="18" width="10" height="9" fill="#000000" />
+<rect x="27" y="29" width="275" height="13" fill="url(#titlebar-p38)" />
+<rect x="28" y="30" width="1" height="12" fill="url(#titlebar-p41)" />
+</g></g>
+<!-- bars.title left_fill; bars.title right_fill -->
+<g clip-path="url(#title-bar-c7)"><g transform="translate(-19 -15)"><rect x="27" y="0" width="275" height="15" fill="url(#titlebar-p13)" />
+<rect x="27" y="15" width="275" height="14" fill="url(#titlebar-p26)" />
+<rect x="46" y="20" width="93" height="6" fill="url(#titlebar-p32)" />
+<rect x="27" y="29" width="275" height="13" fill="url(#titlebar-p38)" />
+</g></g>
+</svg>

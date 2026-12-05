@@ -5,7 +5,7 @@
 name = "Popamp Classified"
 author = "Steve Gedikian, John Slegers, PeterPan, Wildrose-Wally (vector port by Popamp)"
 format_version = 1
-min_popamp = "1.2.0"
+min_popamp = "1.4.0"
 
 [colors.Silver]
 tone-16 = "#040404"
@@ -1035,22 +1035,16 @@ tone-782 = "#d6b699"
 tone-859 = "#dec8b5"
 tone-875 = "#d6cdc4"
 
+# The lettering of the small texts and the play time.
 [sheets]
-main = "sheets/main.svg"
-cbuttons = "sheets/cbuttons.svg"
-titlebar = "sheets/titlebar.svg"
-shufrep = "sheets/shufrep.svg"
-volume = "sheets/volume.svg"
-balance = "sheets/balance.svg"
-posbar = "sheets/posbar.svg"
-text = "sheets/text.svg"
-numbers = "sheets/numbers.svg"
-nums_ex = "sheets/nums_ex.svg"
-monoster = "sheets/monoster.svg"
-playpaus = "sheets/playpaus.svg"
-eqmain = "sheets/eqmain.svg"
-eq_ex = "sheets/eq_ex.svg"
-pledit = "sheets/pledit.svg"
+text = "text.svg"
+numbers = "numbers.svg"
+nums_ex = "nums_ex.svg"
+
+# The letters of plug-in windows' names.
+[title]
+size = 8
+color = "#ffffff"
 
 [playlist]
 normal = "#c4ffc4"
@@ -1065,10 +1059,504 @@ colors = [
     "#299400", "#188408", "#ffffff", "#d6d6de", "#b5bdbd", "#a0aaaf", "#949ca5", "#969696",
 ]
 
-# --- the main window's bar view, from the sheets above ---
+[bars.title]
+height = 14
+left = { normal = { file = "title/bar.svg", area = [0, 0, 3, 14] }, inactive = { file = "title/bar.svg", area = [5, 0, 3, 14] } }
+left_buttons = { normal = { file = "title/bar.svg", area = [18, 0, 1, 14] }, inactive = { file = "title/bar.svg", area = [24, 0, 1, 14] } }
+left_fill = { normal = { file = "title/bar.svg", area = [21, 0, 1, 14] }, inactive = { file = "title/bar.svg", area = [27, 0, 1, 14] } }
+title_left = { normal = { file = "title/bar.svg", area = [18, 0, 1, 14] }, inactive = { file = "title/bar.svg", area = [24, 0, 1, 14] } }
+title_back = { normal = { file = "title/bar.svg", area = [18, 0, 1, 14] }, inactive = { file = "title/bar.svg", area = [24, 0, 1, 14] } }
+title_right = { normal = { file = "title/bar.svg", area = [18, 0, 1, 14] }, inactive = { file = "title/bar.svg", area = [24, 0, 1, 14] } }
+right_fill = { normal = { file = "title/bar.svg", area = [21, 0, 1, 14] }, inactive = { file = "title/bar.svg", area = [27, 0, 1, 14] } }
+right_buttons = { normal = { file = "title/bar.svg", area = [18, 0, 1, 14] }, inactive = { file = "title/bar.svg", area = [24, 0, 1, 14] } }
+right = { normal = { file = "title/bar.svg", area = [10, 0, 2, 14] }, inactive = { file = "title/bar.svg", area = [14, 0, 2, 14] } }
+
+[shade_bars.main]
+height = 14
+left = { normal = { file = "main.svg", area = [241, 149, 3, 14] }, inactive = { file = "main.svg", area = [246, 149, 3, 14] } }
+left_buttons = { normal = { file = "main.svg", area = [10, 104, 1, 14] }, inactive = { file = "main.svg", area = [0, 149, 1, 14] } }
+fill = { normal = { file = "main.svg", area = [10, 104, 1, 14] }, inactive = { file = "main.svg", area = [0, 149, 1, 14] } }
+right_buttons = { normal = { file = "main.svg", area = [10, 104, 1, 14] }, inactive = { file = "main.svg", area = [0, 149, 1, 14] } }
+right = { normal = { file = "main.svg", area = [251, 149, 2, 14] }, inactive = { file = "main.svg", area = [255, 149, 2, 14] } }
+
+[[shade_bars.main.element]]
+type = "image"
+rect = [3, 0, 239, 14]
+normal = { file = "main.svg", area = [10, 104, 239, 14] }
+inactive = { file = "main.svg", area = [0, 149, 239, 14] }
+
+[[shade_bars.main.element]]
+type = "drag"
+edges = [0, 0, "end", 14]
+double = "toggle-windowshade"
+
+[[shade_bars.main.element]]
+type = "text"
+rect = [130, 4, 25, 6]
+text = "short-time"
+hide = "stopped"
+
+[[shade_bars.main.element]]
+type = "slider"
+rect = [226, 4, 15, 7]
+value = "position"
+track = { file = "main.svg", first = [168, 165, 15, 7], step = [0, 0], count = 1 }
+thumb = { normal = { file = "main.svg", area = [215, 165, 3, 7] } }
+thumb_len = 3
+live = false
+show = "seekable"
+cursor = "wsposbar"
+
+[[shade_bars.main.element]]
+type = "button"
+rect = [168, 2, 9, 10]
+click = "previous"
+shift = "back5s"
+ctrl = "start-of-list"
+
+[[shade_bars.main.element]]
+type = "button"
+rect = [177, 2, 9, 10]
+click = "play"
+shift = "open-file"
+ctrl = "open-url"
+
+[[shade_bars.main.element]]
+type = "button"
+rect = [186, 2, 9, 10]
+click = "pause"
+
+[[shade_bars.main.element]]
+type = "button"
+rect = [195, 2, 9, 10]
+click = "stop"
+shift = "stop-fadeout"
+ctrl = "stop-after-current"
+
+[[shade_bars.main.element]]
+type = "button"
+rect = [204, 2, 9, 10]
+click = "next"
+shift = "fwd5s"
+ctrl = "end-of-list"
+
+[[shade_bars.main.element]]
+type = "button"
+rect = [213, 2, 9, 10]
+click = "open-file"
+shift = "open-folder"
+ctrl = "open-url"
+
+[shade_bars.eq]
+height = 14
+left = { normal = { file = "equalizer.svg", area = [251, 141, 3, 14] }, inactive = { file = "equalizer.svg", area = [256, 141, 3, 14] } }
+left_buttons = { normal = { file = "equalizer.svg", area = [0, 125, 1, 14] }, inactive = { file = "equalizer.svg", area = [0, 141, 1, 14] } }
+fill = { normal = { file = "equalizer.svg", area = [0, 125, 1, 14] }, inactive = { file = "equalizer.svg", area = [0, 141, 1, 14] } }
+right_buttons = { normal = { file = "equalizer.svg", area = [0, 125, 1, 14] }, inactive = { file = "equalizer.svg", area = [0, 141, 1, 14] } }
+right = { normal = { file = "equalizer.svg", area = [261, 141, 2, 14] }, inactive = { file = "equalizer.svg", area = [265, 141, 2, 14] } }
+
+[[shade_bars.eq.element]]
+type = "image"
+rect = [3, 0, 249, 14]
+normal = { file = "equalizer.svg", area = [0, 125, 249, 14] }
+inactive = { file = "equalizer.svg", area = [0, 141, 249, 14] }
+
+[[shade_bars.eq.element]]
+type = "drag"
+edges = [0, 0, "end", 14]
+double = "toggle-eq-shade"
+cursor = "eqtitle"
+
+[[shade_bars.eq.element]]
+type = "slider"
+rect = [61, 4, 97, 7]
+value = "volume"
+thumb_thirds = [{ file = "equalizer.svg", area = [269, 141, 3, 7] }, { file = "equalizer.svg", area = [274, 141, 3, 7] }, { file = "equalizer.svg", area = [0, 157, 3, 7] }]
+thumb_len = 3
+detent = 0
+cursor = "volbal"
+
+[[shade_bars.eq.element]]
+type = "slider"
+rect = [164, 4, 42, 7]
+value = "balance"
+thumb_thirds = [{ file = "equalizer.svg", area = [5, 157, 3, 7] }, { file = "equalizer.svg", area = [10, 157, 3, 7] }, { file = "equalizer.svg", area = [15, 157, 3, 7] }]
+thumb_len = 3
+detent = 4
+cursor = "volbal"
+
+[shade_bars.playlist]
+height = 14
+left = { normal = { file = "main.svg", area = [241, 149, 3, 14] }, inactive = { file = "main.svg", area = [246, 149, 3, 14] } }
+left_buttons = { normal = { file = "main.svg", area = [10, 104, 1, 14] }, inactive = { file = "main.svg", area = [0, 149, 1, 14] } }
+fill = { normal = { file = "main.svg", area = [10, 104, 1, 14] }, inactive = { file = "main.svg", area = [0, 149, 1, 14] } }
+right_buttons = { normal = { file = "main.svg", area = [10, 104, 1, 14] }, inactive = { file = "main.svg", area = [0, 149, 1, 14] } }
+right = { normal = { file = "main.svg", area = [251, 149, 2, 14] }, inactive = { file = "main.svg", area = [255, 149, 2, 14] } }
+
+[[shade_bars.playlist.element]]
+type = "image"
+rect = [4, 0, 6, 14]
+normal = { file = "main.svg", area = [85, 104, 2, 14] }
+inactive = { file = "main.svg", area = [75, 149, 2, 14] }
+
+[[shade_bars.playlist.element]]
+type = "image"
+edges = [6, 0, "end-29", 14]
+normal = { file = "main.svg", area = [97, 104, 10, 14] }
+inactive = { file = "main.svg", area = [87, 149, 10, 14] }
+fill = "tile"
+
+[[shade_bars.playlist.element]]
+type = "image"
+edges = ["end-29", 0, "end-27", 14]
+normal = { file = "main.svg", area = [165, 104, 2, 14] }
+inactive = { file = "main.svg", area = [155, 149, 2, 14] }
+
+[[shade_bars.playlist.element]]
+type = "drag"
+edges = [0, 0, "end", 14]
+double = "toggle-pl-shade"
+
+[[shade_bars.playlist.element]]
+type = "text"
+edges = [8, 4, "end-30", 10]
+text = "title"
 
 [[window]]
-key = "main"
+id = "main"
+placement = "free"
+empty_press = "move-if-easy"
+wheel_volume = 8
+
+[window.normal]
+size = [275, 116]
+cursor = "normal"
+title_bar = "title"
+title_letters = { normal = { file = "title/names.svg", area = [74, 32, 51, 14] }, inactive = { file = "title/names.svg", area = [127, 32, 51, 14] } }
+
+[[window.normal.element]]
+type = "image"
+rect = [0, 14, 275, 102]
+normal = { file = "main.svg", area = [0, 0, 275, 102] }
+
+[[window.normal.element]]
+type = "drag"
+rect = [0, 0, 275, 14]
+double = "toggle-windowshade"
+cursor = "titlebar"
+
+[[window.normal.element]]
+type = "image"
+rect = [10, 22, 8, 43]
+normal = { file = "main.svg", area = [0, 104, 8, 43] }
+
+[[window.normal.element]]
+type = "button"
+rect = [10, 22, 8, 11]
+menu_press = "options"
+tip = "Options Menu"
+
+[[window.normal.element]]
+type = "toggle"
+rect = [10, 33, 8, 7]
+pressed = { file = "main.svg", area = [185, 165, 8, 7] }
+on = { file = "main.svg", area = [185, 165, 8, 7] }
+on_pressed = { file = "main.svg", area = [185, 165, 8, 7] }
+flag = "always-on-top"
+click = "toggle-always-on-top"
+tip = "Toggle Always-On-Top"
+
+[[window.normal.element]]
+type = "button"
+rect = [10, 40, 8, 7]
+pressed = { file = "main.svg", area = [195, 165, 8, 7] }
+click = "file-info"
+tip = "File Info Box"
+
+[[window.normal.element]]
+type = "toggle"
+rect = [10, 47, 8, 8]
+pressed = { file = "main.svg", area = [158, 165, 8, 8] }
+on = { file = "main.svg", area = [158, 165, 8, 8] }
+on_pressed = { file = "main.svg", area = [158, 165, 8, 8] }
+flag = "double-size"
+click = "toggle-double-size"
+tip = "Toggle Doublesize Mode"
+
+[[window.normal.element]]
+type = "button"
+rect = [10, 55, 8, 10]
+pressed = { file = "main.svg", area = [205, 165, 8, 7] }
+menu_release = "vis"
+tip = "Visualization Menu"
+menu = "vis"
+
+[[window.normal.element]]
+type = "image"
+rect = [26, 28, 9, 9]
+normal = { file = "main.svg", area = [120, 165, 9, 9] }
+show = "playing"
+
+[[window.normal.element]]
+type = "image"
+rect = [24, 28, 3, 9]
+normal = { file = "main.svg", area = [153, 165, 3, 9] }
+show = "playing"
+
+[[window.normal.element]]
+type = "image"
+rect = [26, 28, 9, 9]
+normal = { file = "main.svg", area = [131, 165, 9, 9] }
+show = "paused"
+
+[[window.normal.element]]
+type = "image"
+rect = [26, 28, 9, 9]
+normal = { file = "main.svg", area = [142, 165, 9, 9] }
+show = "stopped"
+
+[[window.normal.element]]
+type = "clock"
+rect = [36, 26, 63, 13]
+hide = "stopped"
+
+[[window.normal.element]]
+type = "button"
+rect = [36, 26, 63, 13]
+press = "toggle-time-mode"
+menu = "time"
+
+[[window.normal.element]]
+type = "marquee"
+rect = [109, 24, 158, 12]
+area = [2, 3, 154, 6]
+double = "file-info"
+cursor = "songname"
+tip = "Song Title (right-click for options)"
+menu = "song-title"
+
+[[window.normal.element]]
+type = "text"
+rect = [111, 43, 15, 6]
+text = "kbps"
+
+[[window.normal.element]]
+type = "text"
+rect = [156, 43, 10, 6]
+text = "khz"
+
+[[window.normal.element]]
+type = "image"
+rect = [239, 41, 29, 12]
+normal = { file = "main.svg", area = [31, 165, 29, 12] }
+on = { file = "main.svg", area = [0, 165, 29, 12] }
+lit = "stereo"
+
+[[window.normal.element]]
+type = "image"
+rect = [212, 41, 27, 12]
+normal = { file = "main.svg", area = [91, 165, 27, 12] }
+on = { file = "main.svg", area = [62, 165, 27, 12] }
+lit = "mono"
+
+[[window.normal.element]]
+type = "vis"
+rect = [24, 43, 76, 16]
+
+[[window.normal.element]]
+type = "button"
+rect = [24, 43, 76, 16]
+press = "cycle-vis-mode"
+menu = "vis"
+
+[[window.normal.element]]
+type = "slider"
+rect = [16, 72, 248, 10]
+value = "position"
+track = { file = "controls/position.svg", first = [0, 0, 248, 10], step = [0, 0], count = 1 }
+thumb = { normal = { file = "controls/position.svg", area = [250, 0, 29, 10] }, pressed = { file = "controls/position.svg", area = [0, 12, 29, 10] } }
+thumb_len = 29
+live = false
+show = "seekable"
+cursor = "posbar"
+menu = "seek"
+
+[[window.normal.element]]
+type = "slider"
+rect = [107, 57, 68, 13]
+value = "volume"
+track = { file = "controls/volume.svg", first = [0, 0, 68, 13], step = [0, 15], count = 28 }
+thumb = { normal = { file = "controls/volume.svg", area = [86, 0, 14, 11], offset = [0, 1] }, pressed = { file = "controls/volume.svg", area = [70, 0, 14, 11], offset = [0, 1] } }
+thumb_len = 14
+cursor = "volbal"
+tip = "Volume"
+
+[[window.normal.element]]
+type = "slider"
+rect = [177, 57, 38, 13]
+value = "balance"
+track = { file = "controls/balance.svg", first = [0, 0, 38, 13], step = [0, 15], count = 28, map = "from-middle" }
+thumb = { normal = { file = "controls/balance.svg", area = [56, 0, 14, 11], offset = [0, 1] }, pressed = { file = "controls/balance.svg", area = [40, 0, 14, 11], offset = [0, 1] } }
+thumb_len = 14
+detent = 16
+cursor = "volbal"
+tip = "Balance"
+
+[[window.normal.element]]
+type = "button"
+rect = [16, 88, 23, 18]
+normal = { file = "controls/transport.svg", area = [0, 0, 23, 18] }
+pressed = { file = "controls/transport.svg", area = [100, 0, 23, 18] }
+click = "previous"
+shift = "back5s"
+ctrl = "start-of-list"
+menu = "previous"
+tip = "Previous"
+
+[[window.normal.element]]
+type = "button"
+rect = [39, 88, 23, 18]
+normal = { file = "controls/transport.svg", area = [25, 0, 23, 18] }
+pressed = { file = "controls/transport.svg", area = [125, 0, 23, 18] }
+click = "play"
+shift = "open-file"
+ctrl = "open-url"
+menu = "play"
+tip = "Play"
+
+[[window.normal.element]]
+type = "button"
+rect = [62, 88, 23, 18]
+normal = { file = "controls/transport.svg", area = [50, 0, 23, 18] }
+pressed = { file = "controls/transport.svg", area = [150, 0, 23, 18] }
+click = "pause"
+menu = "pause"
+tip = "Pause"
+
+[[window.normal.element]]
+type = "button"
+rect = [85, 88, 23, 18]
+normal = { file = "controls/transport.svg", area = [75, 0, 23, 18] }
+pressed = { file = "controls/transport.svg", area = [175, 0, 23, 18] }
+click = "stop"
+shift = "stop-fadeout"
+ctrl = "stop-after-current"
+menu = "stop"
+tip = "Stop"
+
+[[window.normal.element]]
+type = "button"
+rect = [108, 88, 22, 18]
+normal = { file = "controls/transport.svg", area = [200, 0, 22, 18] }
+pressed = { file = "controls/transport.svg", area = [224, 0, 22, 18] }
+click = "next"
+shift = "fwd5s"
+ctrl = "end-of-list"
+menu = "next"
+tip = "Next"
+
+[[window.normal.element]]
+type = "button"
+rect = [136, 89, 22, 16]
+normal = { file = "controls/transport.svg", area = [248, 0, 22, 16] }
+pressed = { file = "controls/transport.svg", area = [0, 20, 22, 16] }
+click = "open-file"
+shift = "open-folder"
+ctrl = "open-url"
+menu = "eject"
+tip = "Open"
+
+[[window.normal.element]]
+type = "toggle"
+rect = [164, 89, 47, 15]
+normal = { file = "controls/toggles.svg", area = [0, 0, 47, 15] }
+pressed = { file = "controls/toggles.svg", area = [49, 0, 47, 15] }
+on = { file = "controls/toggles.svg", area = [98, 0, 47, 15] }
+on_pressed = { file = "controls/toggles.svg", area = [147, 0, 47, 15] }
+flag = "shuffle"
+click = "toggle-shuffle"
+menu = "shuffle"
+
+[[window.normal.element]]
+type = "toggle"
+rect = [210, 89, 28, 15]
+normal = { file = "controls/toggles.svg", area = [196, 0, 28, 15] }
+pressed = { file = "controls/toggles.svg", area = [226, 0, 28, 15] }
+on = { file = "controls/toggles.svg", area = [0, 17, 28, 15] }
+on_pressed = { file = "controls/toggles.svg", area = [30, 17, 28, 15] }
+flag = "repeat"
+click = "toggle-repeat"
+menu = "repeat"
+
+[[window.normal.element]]
+type = "toggle"
+rect = [219, 58, 23, 12]
+normal = { file = "controls/toggles.svg", area = [60, 17, 23, 12] }
+pressed = { file = "controls/toggles.svg", area = [110, 17, 23, 12] }
+on = { file = "controls/toggles.svg", area = [160, 17, 23, 12] }
+on_pressed = { file = "controls/toggles.svg", area = [210, 17, 23, 12] }
+flag = "eq-window"
+click = "toggle-eq-window"
+
+[[window.normal.element]]
+type = "toggle"
+rect = [242, 58, 23, 12]
+normal = { file = "controls/toggles.svg", area = [85, 17, 23, 12] }
+pressed = { file = "controls/toggles.svg", area = [135, 17, 23, 12] }
+on = { file = "controls/toggles.svg", area = [185, 17, 23, 12] }
+on_pressed = { file = "controls/toggles.svg", area = [235, 17, 23, 12] }
+flag = "playlist-window"
+click = "toggle-playlist-window"
+
+[window.shade]
+size = [275, 14]
+cursor = "wsnormal"
+shade_bar = "main"
+
+[[window.bar_button]]
+type = "button"
+rect = [6, 3, 9, 9]
+corner = "left"
+gap = [0, 4]
+normal = { file = "title/buttons.svg", area = [22, 0, 9, 9] }
+pressed = { file = "title/buttons.svg", area = [55, 0, 9, 9] }
+menu_press = "main"
+cursor = "mainmenu"
+tip = "Main Menu"
+
+[[window.bar_button]]
+type = "button"
+rect = [24, 3, 9, 9]
+corner = "right"
+gap = [1, 0]
+normal = { file = "title/buttons.svg", area = [33, 0, 9, 9] }
+pressed = { file = "title/buttons.svg", area = [66, 0, 9, 9] }
+click = "minimize"
+cursor = "min"
+tip = "Minimize"
+
+[[window.bar_button]]
+type = "toggle"
+rect = [14, 3, 9, 9]
+corner = "right"
+flag = "shaded"
+normal = { file = "title/buttons.svg", area = [88, 0, 9, 9] }
+pressed = { file = "title/buttons.svg", area = [99, 0, 9, 9] }
+on = { file = "title/buttons.svg", area = [110, 0, 9, 9] }
+on_pressed = { file = "title/buttons.svg", area = [121, 0, 9, 9] }
+click = "toggle-windowshade"
+cursor = "winbut"
+tip = "Toggle Windowshade Mode"
+
+[[window.bar_button]]
+type = "button"
+rect = [4, 3, 9, 9]
+corner = "right"
+normal = { file = "title/buttons.svg", area = [44, 0, 9, 9] }
+pressed = { file = "title/buttons.svg", area = [77, 0, 9, 9] }
+click = "exit"
+cursor = "close"
+tip = "Close"
 
 [window.bar]
 edge = "bottom"
@@ -1102,8 +1590,8 @@ tip = "Main Menu"
 [[window.bar.element]]
 type = "button"
 rect = [18, 2, 23, 18]
-normal = { file = "sheets/cbuttons.svg", area = [0, 0, 23, 18] }
-pressed = { file = "sheets/cbuttons.svg", area = [0, 18, 23, 18] }
+normal = { file = "controls/transport.svg", area = [0, 0, 23, 18] }
+pressed = { file = "controls/transport.svg", area = [100, 0, 23, 18] }
 click = "previous"
 shift = "back5s"
 ctrl = "start-of-list"
@@ -1113,8 +1601,8 @@ tip = "Previous"
 [[window.bar.element]]
 type = "button"
 rect = [41, 2, 23, 18]
-normal = { file = "sheets/cbuttons.svg", area = [23, 0, 23, 18] }
-pressed = { file = "sheets/cbuttons.svg", area = [23, 18, 23, 18] }
+normal = { file = "controls/transport.svg", area = [25, 0, 23, 18] }
+pressed = { file = "controls/transport.svg", area = [125, 0, 23, 18] }
 click = "play"
 shift = "open-file"
 ctrl = "open-url"
@@ -1124,8 +1612,8 @@ tip = "Play"
 [[window.bar.element]]
 type = "button"
 rect = [64, 2, 23, 18]
-normal = { file = "sheets/cbuttons.svg", area = [46, 0, 23, 18] }
-pressed = { file = "sheets/cbuttons.svg", area = [46, 18, 23, 18] }
+normal = { file = "controls/transport.svg", area = [50, 0, 23, 18] }
+pressed = { file = "controls/transport.svg", area = [150, 0, 23, 18] }
 click = "pause"
 menu = "pause"
 tip = "Pause"
@@ -1133,8 +1621,8 @@ tip = "Pause"
 [[window.bar.element]]
 type = "button"
 rect = [87, 2, 23, 18]
-normal = { file = "sheets/cbuttons.svg", area = [69, 0, 23, 18] }
-pressed = { file = "sheets/cbuttons.svg", area = [69, 18, 23, 18] }
+normal = { file = "controls/transport.svg", area = [75, 0, 23, 18] }
+pressed = { file = "controls/transport.svg", area = [175, 0, 23, 18] }
 click = "stop"
 shift = "stop-fadeout"
 ctrl = "stop-after-current"
@@ -1144,8 +1632,8 @@ tip = "Stop"
 [[window.bar.element]]
 type = "button"
 rect = [110, 2, 22, 18]
-normal = { file = "sheets/cbuttons.svg", area = [92, 0, 22, 18] }
-pressed = { file = "sheets/cbuttons.svg", area = [92, 18, 22, 18] }
+normal = { file = "controls/transport.svg", area = [200, 0, 22, 18] }
+pressed = { file = "controls/transport.svg", area = [224, 0, 22, 18] }
 click = "next"
 shift = "fwd5s"
 ctrl = "end-of-list"
@@ -1155,8 +1643,8 @@ tip = "Next"
 [[window.bar.element]]
 type = "button"
 rect = [138, 3, 22, 16]
-normal = { file = "sheets/cbuttons.svg", area = [114, 0, 22, 16] }
-pressed = { file = "sheets/cbuttons.svg", area = [114, 16, 22, 16] }
+normal = { file = "controls/transport.svg", area = [248, 0, 22, 16] }
+pressed = { file = "controls/transport.svg", area = [0, 20, 22, 16] }
 click = "open-file"
 shift = "open-folder"
 ctrl = "open-url"
@@ -1166,19 +1654,19 @@ tip = "Open"
 [[window.bar.element]]
 type = "image"
 rect = [167, 6, 9, 9]
-normal = { file = "sheets/playpaus.svg", area = [0, 0, 9, 9] }
+normal = { file = "main.svg", area = [120, 165, 9, 9] }
 show = "playing"
 
 [[window.bar.element]]
 type = "image"
 rect = [167, 6, 9, 9]
-normal = { file = "sheets/playpaus.svg", area = [9, 0, 9, 9] }
+normal = { file = "main.svg", area = [131, 165, 9, 9] }
 show = "paused"
 
 [[window.bar.element]]
 type = "image"
 rect = [167, 6, 9, 9]
-normal = { file = "sheets/playpaus.svg", area = [18, 0, 9, 9] }
+normal = { file = "main.svg", area = [142, 165, 9, 9] }
 show = "stopped"
 
 [[window.bar.element]]
@@ -1214,7 +1702,7 @@ menu = "song-title"
 type = "slider"
 edges = [322, 11, "end-227", 19]
 value = "position"
-thumb = { normal = { file = "sheets/posbar.svg", area = [248, 1, 29, 8] }, pressed = { file = "sheets/posbar.svg", area = [278, 1, 29, 8] } }
+thumb = { normal = { file = "controls/position.svg", area = [250, 1, 29, 8] }, pressed = { file = "controls/position.svg", area = [0, 13, 29, 8] } }
 thumb_len = 29
 live = false
 show = "seekable"
@@ -1225,8 +1713,8 @@ menu = "seek"
 type = "slider"
 edges = ["end-218", 4, "end-150", 17]
 value = "volume"
-track = { file = "sheets/volume.svg", first = [0, 0, 68, 13], step = [0, 15], count = 28 }
-thumb = { normal = { file = "sheets/volume.svg", area = [15, 422, 14, 11], offset = [0, 1] }, pressed = { file = "sheets/volume.svg", area = [0, 422, 14, 11], offset = [0, 1] } }
+track = { file = "controls/volume.svg", first = [0, 0, 68, 13], step = [0, 15], count = 28 }
+thumb = { normal = { file = "controls/volume.svg", area = [86, 0, 14, 11], offset = [0, 1] }, pressed = { file = "controls/volume.svg", area = [70, 0, 14, 11], offset = [0, 1] } }
 thumb_len = 14
 reset = 200
 wheel_step = 8
@@ -1236,30 +1724,30 @@ tip = "Volume"
 [[window.bar.element]]
 type = "toggle"
 edges = ["end-145", 5, "end-122", 17]
-normal = { file = "sheets/shufrep.svg", area = [0, 61, 23, 12] }
-pressed = { file = "sheets/shufrep.svg", area = [46, 61, 23, 12] }
-on = { file = "sheets/shufrep.svg", area = [0, 73, 23, 12] }
-on_pressed = { file = "sheets/shufrep.svg", area = [46, 73, 23, 12] }
+normal = { file = "controls/toggles.svg", area = [60, 17, 23, 12] }
+pressed = { file = "controls/toggles.svg", area = [110, 17, 23, 12] }
+on = { file = "controls/toggles.svg", area = [160, 17, 23, 12] }
+on_pressed = { file = "controls/toggles.svg", area = [210, 17, 23, 12] }
 flag = "eq-window"
 click = "toggle-eq-window"
 
 [[window.bar.element]]
 type = "toggle"
 edges = ["end-122", 5, "end-99", 17]
-normal = { file = "sheets/shufrep.svg", area = [23, 61, 23, 12] }
-pressed = { file = "sheets/shufrep.svg", area = [69, 61, 23, 12] }
-on = { file = "sheets/shufrep.svg", area = [23, 73, 23, 12] }
-on_pressed = { file = "sheets/shufrep.svg", area = [69, 73, 23, 12] }
+normal = { file = "controls/toggles.svg", area = [85, 17, 23, 12] }
+pressed = { file = "controls/toggles.svg", area = [135, 17, 23, 12] }
+on = { file = "controls/toggles.svg", area = [185, 17, 23, 12] }
+on_pressed = { file = "controls/toggles.svg", area = [235, 17, 23, 12] }
 flag = "playlist-window"
 click = "toggle-playlist-window"
 
 [[window.bar.element]]
 type = "toggle"
 edges = ["end-94", 5, "end-72", 16]
-normal = { file = "sheets/shufrep.svg", area = [28, 2, 22, 11] }
-pressed = { file = "sheets/shufrep.svg", area = [28, 17, 22, 11] }
-on = { file = "sheets/shufrep.svg", area = [28, 32, 22, 11] }
-on_pressed = { file = "sheets/shufrep.svg", area = [28, 47, 22, 11] }
+normal = { file = "controls/toggles.svg", area = [0, 2, 22, 11] }
+pressed = { file = "controls/toggles.svg", area = [49, 2, 22, 11] }
+on = { file = "controls/toggles.svg", area = [98, 2, 22, 11] }
+on_pressed = { file = "controls/toggles.svg", area = [147, 2, 22, 11] }
 flag = "shuffle"
 click = "toggle-shuffle"
 menu = "shuffle"
@@ -1267,10 +1755,10 @@ menu = "shuffle"
 [[window.bar.element]]
 type = "toggle"
 edges = ["end-69", 5, "end-47", 16]
-normal = { file = "sheets/shufrep.svg", area = [53, 2, 22, 11] }
-pressed = { file = "sheets/shufrep.svg", area = [53, 17, 22, 11] }
-on = { file = "sheets/shufrep.svg", area = [53, 32, 22, 11] }
-on_pressed = { file = "sheets/shufrep.svg", area = [53, 47, 22, 11] }
+normal = { file = "controls/toggles.svg", area = [25, 2, 22, 11] }
+pressed = { file = "controls/toggles.svg", area = [74, 2, 22, 11] }
+on = { file = "controls/toggles.svg", area = [123, 2, 22, 11] }
+on_pressed = { file = "controls/toggles.svg", area = [172, 2, 22, 11] }
 flag = "shuffle"
 click = "toggle-shuffle"
 menu = "shuffle"
@@ -1278,10 +1766,10 @@ menu = "shuffle"
 [[window.bar.element]]
 type = "toggle"
 edges = ["end-44", 5, "end-22", 16]
-normal = { file = "sheets/shufrep.svg", area = [4, 2, 22, 11] }
-pressed = { file = "sheets/shufrep.svg", area = [4, 17, 22, 11] }
-on = { file = "sheets/shufrep.svg", area = [4, 32, 22, 11] }
-on_pressed = { file = "sheets/shufrep.svg", area = [4, 47, 22, 11] }
+normal = { file = "controls/toggles.svg", area = [200, 2, 22, 11] }
+pressed = { file = "controls/toggles.svg", area = [230, 2, 22, 11] }
+on = { file = "controls/toggles.svg", area = [4, 19, 22, 11] }
+on_pressed = { file = "controls/toggles.svg", area = [34, 19, 22, 11] }
 flag = "repeat"
 click = "toggle-repeat"
 menu = "repeat"
@@ -1294,10 +1782,431 @@ pressed = { file = "bar/buttons.svg", area = [11, 11, 11, 11] }
 click = "exit"
 tip = "Close"
 
-# --- the media library, in the playlist's frame from the sheets above ---
+[[window]]
+id = "equalizer"
+placement = "docked"
+empty_press = "move"
+wheel_volume = 8
+
+[window.normal]
+size = [275, 116]
+cursor = "eqnormal"
+title_bar = "title"
+title_letters = { normal = { file = "title/names.svg", area = [192, 16, 72, 14] }, inactive = { file = "title/names.svg", area = [0, 32, 72, 14] } }
+
+[[window.normal.element]]
+type = "image"
+rect = [0, 14, 275, 102]
+normal = { file = "equalizer.svg", area = [0, 0, 275, 102] }
+
+[[window.normal.element]]
+type = "drag"
+rect = [0, 0, 275, 14]
+double = "toggle-eq-shade"
+cursor = "eqtitle"
+
+[[window.normal.element]]
+type = "toggle"
+rect = [14, 18, 26, 12]
+normal = { file = "controls/eq-buttons.svg", area = [228, 0, 26, 12] }
+pressed = { file = "controls/eq-buttons.svg", area = [28, 14, 26, 12] }
+on = { file = "controls/eq-buttons.svg", area = [0, 14, 26, 12] }
+on_pressed = { file = "controls/eq-buttons.svg", area = [56, 14, 26, 12] }
+flag = "eq-on"
+click = "toggle-eq"
+
+[[window.normal.element]]
+type = "toggle"
+rect = [40, 18, 32, 12]
+normal = { file = "controls/eq-buttons.svg", area = [92, 0, 32, 12] }
+pressed = { file = "controls/eq-buttons.svg", area = [160, 0, 32, 12] }
+on = { file = "controls/eq-buttons.svg", area = [126, 0, 32, 12] }
+on_pressed = { file = "controls/eq-buttons.svg", area = [194, 0, 32, 12] }
+flag = "eq-autoload"
+click = "toggle-eq-autoload"
+
+[[window.normal.element]]
+type = "button"
+rect = [217, 18, 44, 12]
+normal = { file = "controls/eq-buttons.svg", area = [0, 0, 44, 12] }
+pressed = { file = "controls/eq-buttons.svg", area = [46, 0, 44, 12] }
+menu_press = "eq-presets"
+menu = "eq-presets"
+
+[[window.normal.element]]
+type = "slider"
+rect = [21, 38, 14, 63]
+value = "preamp"
+vertical = true
+track = { file = "controls/eq-slider.svg", first = [0, 0, 14, 63], step = [15, 65], count = 28, per_row = 14, map = "falling" }
+thumb = { normal = { file = "controls/eq-slider.svg", area = [211, 0, 11, 11], offset = [1, 0] }, pressed = { file = "controls/eq-slider.svg", area = [224, 0, 11, 11], offset = [1, 0] } }
+thumb_len = 11
+reset = 31
+wheel_step = -2
+cursor = "eqslid"
+menu = "eq-presets"
+
+[[window.normal.element]]
+type = "slider"
+rect = [78, 38, 14, 63]
+value = "eq-band-1"
+vertical = true
+track = { file = "controls/eq-slider.svg", first = [0, 0, 14, 63], step = [15, 65], count = 28, per_row = 14, map = "falling" }
+thumb = { normal = { file = "controls/eq-slider.svg", area = [211, 0, 11, 11], offset = [1, 0] }, pressed = { file = "controls/eq-slider.svg", area = [224, 0, 11, 11], offset = [1, 0] } }
+thumb_len = 11
+reset = 31
+wheel_step = -2
+cursor = "eqslid"
+menu = "eq-presets"
+
+[[window.normal.element]]
+type = "slider"
+rect = [96, 38, 14, 63]
+value = "eq-band-2"
+vertical = true
+track = { file = "controls/eq-slider.svg", first = [0, 0, 14, 63], step = [15, 65], count = 28, per_row = 14, map = "falling" }
+thumb = { normal = { file = "controls/eq-slider.svg", area = [211, 0, 11, 11], offset = [1, 0] }, pressed = { file = "controls/eq-slider.svg", area = [224, 0, 11, 11], offset = [1, 0] } }
+thumb_len = 11
+reset = 31
+wheel_step = -2
+cursor = "eqslid"
+menu = "eq-presets"
+
+[[window.normal.element]]
+type = "slider"
+rect = [114, 38, 14, 63]
+value = "eq-band-3"
+vertical = true
+track = { file = "controls/eq-slider.svg", first = [0, 0, 14, 63], step = [15, 65], count = 28, per_row = 14, map = "falling" }
+thumb = { normal = { file = "controls/eq-slider.svg", area = [211, 0, 11, 11], offset = [1, 0] }, pressed = { file = "controls/eq-slider.svg", area = [224, 0, 11, 11], offset = [1, 0] } }
+thumb_len = 11
+reset = 31
+wheel_step = -2
+cursor = "eqslid"
+menu = "eq-presets"
+
+[[window.normal.element]]
+type = "slider"
+rect = [132, 38, 14, 63]
+value = "eq-band-4"
+vertical = true
+track = { file = "controls/eq-slider.svg", first = [0, 0, 14, 63], step = [15, 65], count = 28, per_row = 14, map = "falling" }
+thumb = { normal = { file = "controls/eq-slider.svg", area = [211, 0, 11, 11], offset = [1, 0] }, pressed = { file = "controls/eq-slider.svg", area = [224, 0, 11, 11], offset = [1, 0] } }
+thumb_len = 11
+reset = 31
+wheel_step = -2
+cursor = "eqslid"
+menu = "eq-presets"
+
+[[window.normal.element]]
+type = "slider"
+rect = [150, 38, 14, 63]
+value = "eq-band-5"
+vertical = true
+track = { file = "controls/eq-slider.svg", first = [0, 0, 14, 63], step = [15, 65], count = 28, per_row = 14, map = "falling" }
+thumb = { normal = { file = "controls/eq-slider.svg", area = [211, 0, 11, 11], offset = [1, 0] }, pressed = { file = "controls/eq-slider.svg", area = [224, 0, 11, 11], offset = [1, 0] } }
+thumb_len = 11
+reset = 31
+wheel_step = -2
+cursor = "eqslid"
+menu = "eq-presets"
+
+[[window.normal.element]]
+type = "slider"
+rect = [168, 38, 14, 63]
+value = "eq-band-6"
+vertical = true
+track = { file = "controls/eq-slider.svg", first = [0, 0, 14, 63], step = [15, 65], count = 28, per_row = 14, map = "falling" }
+thumb = { normal = { file = "controls/eq-slider.svg", area = [211, 0, 11, 11], offset = [1, 0] }, pressed = { file = "controls/eq-slider.svg", area = [224, 0, 11, 11], offset = [1, 0] } }
+thumb_len = 11
+reset = 31
+wheel_step = -2
+cursor = "eqslid"
+menu = "eq-presets"
+
+[[window.normal.element]]
+type = "slider"
+rect = [186, 38, 14, 63]
+value = "eq-band-7"
+vertical = true
+track = { file = "controls/eq-slider.svg", first = [0, 0, 14, 63], step = [15, 65], count = 28, per_row = 14, map = "falling" }
+thumb = { normal = { file = "controls/eq-slider.svg", area = [211, 0, 11, 11], offset = [1, 0] }, pressed = { file = "controls/eq-slider.svg", area = [224, 0, 11, 11], offset = [1, 0] } }
+thumb_len = 11
+reset = 31
+wheel_step = -2
+cursor = "eqslid"
+menu = "eq-presets"
+
+[[window.normal.element]]
+type = "slider"
+rect = [204, 38, 14, 63]
+value = "eq-band-8"
+vertical = true
+track = { file = "controls/eq-slider.svg", first = [0, 0, 14, 63], step = [15, 65], count = 28, per_row = 14, map = "falling" }
+thumb = { normal = { file = "controls/eq-slider.svg", area = [211, 0, 11, 11], offset = [1, 0] }, pressed = { file = "controls/eq-slider.svg", area = [224, 0, 11, 11], offset = [1, 0] } }
+thumb_len = 11
+reset = 31
+wheel_step = -2
+cursor = "eqslid"
+menu = "eq-presets"
+
+[[window.normal.element]]
+type = "slider"
+rect = [222, 38, 14, 63]
+value = "eq-band-9"
+vertical = true
+track = { file = "controls/eq-slider.svg", first = [0, 0, 14, 63], step = [15, 65], count = 28, per_row = 14, map = "falling" }
+thumb = { normal = { file = "controls/eq-slider.svg", area = [211, 0, 11, 11], offset = [1, 0] }, pressed = { file = "controls/eq-slider.svg", area = [224, 0, 11, 11], offset = [1, 0] } }
+thumb_len = 11
+reset = 31
+wheel_step = -2
+cursor = "eqslid"
+menu = "eq-presets"
+
+[[window.normal.element]]
+type = "slider"
+rect = [240, 38, 14, 63]
+value = "eq-band-10"
+vertical = true
+track = { file = "controls/eq-slider.svg", first = [0, 0, 14, 63], step = [15, 65], count = 28, per_row = 14, map = "falling" }
+thumb = { normal = { file = "controls/eq-slider.svg", area = [211, 0, 11, 11], offset = [1, 0] }, pressed = { file = "controls/eq-slider.svg", area = [224, 0, 11, 11], offset = [1, 0] } }
+thumb_len = 11
+reset = 31
+wheel_step = -2
+cursor = "eqslid"
+menu = "eq-presets"
+
+[[window.normal.element]]
+type = "eq-graph"
+rect = [86, 17, 113, 19]
+ground = { file = "equalizer.svg", area = [0, 104, 113, 19] }
+line = { file = "equalizer.svg", area = [115, 104, 1, 19] }
+preamp = { file = "equalizer.svg", area = [20, 157, 113, 1] }
+
+[window.shade]
+size = [275, 14]
+cursor = "eqnormal"
+shade_bar = "eq"
+
+[[window.bar_button]]
+type = "toggle"
+rect = [14, 3, 9, 9]
+corner = "right"
+flag = "shaded"
+normal = { file = "title/buttons.svg", area = [88, 0, 9, 9] }
+pressed = { file = "title/buttons.svg", area = [99, 0, 9, 9] }
+on = { file = "title/buttons.svg", area = [110, 0, 9, 9] }
+on_pressed = { file = "title/buttons.svg", area = [121, 0, 9, 9] }
+click = "toggle-eq-shade"
+gap = [1, 0]
+
+[[window.bar_button]]
+type = "button"
+rect = [4, 3, 9, 9]
+corner = "right"
+normal = { file = "title/buttons.svg", area = [44, 0, 9, 9] }
+pressed = { file = "title/buttons.svg", area = [77, 0, 9, 9] }
+click = "toggle-eq-window"
+cursor = "eqclose"
+tip = "Close"
 
 [[window]]
-key = "library"
+id = "playlist"
+placement = "docked"
+empty_press = "nothing"
+wheel_scrolls_list = true
+
+[window.normal]
+size = [275, 116]
+resize_step = [25, 29]
+cursor = "pnormal"
+title_bar = "title"
+title_letters = { normal = { file = "title/names.svg", area = [0, 0, 102, 14] }, inactive = { file = "title/names.svg", area = [104, 0, 102, 14] } }
+
+[[window.normal.element]]
+type = "image"
+rect = [0, 14, 25, 20]
+normal = { file = "playlist.svg", area = [0, 174, 25, 6] }
+inactive = { file = "playlist.svg", area = [81, 174, 25, 6] }
+
+[[window.normal.element]]
+type = "image"
+edges = [25, 14, "end-25", 20]
+normal = { file = "playlist.svg", area = [27, 174, 25, 6] }
+inactive = { file = "playlist.svg", area = [108, 174, 25, 6] }
+fill = "tile"
+
+[[window.normal.element]]
+type = "image"
+edges = ["end-25", 14, "end", 20]
+normal = { file = "playlist.svg", area = [54, 174, 25, 6] }
+inactive = { file = "playlist.svg", area = [135, 174, 25, 6] }
+
+[[window.normal.element]]
+type = "image"
+edges = [0, 20, 12, "end-38"]
+normal = { file = "playlist.svg", area = [253, 74, 12, 29] }
+fill = "tile"
+
+[[window.normal.element]]
+type = "image"
+edges = ["end-20", 20, "end", "end-38"]
+normal = { file = "playlist.svg", area = [231, 74, 20, 29] }
+fill = "tile"
+
+[[window.normal.element]]
+type = "image"
+edges = [125, "end-38", "end-150", "end"]
+normal = { file = "playlist.svg", area = [204, 74, 25, 38] }
+fill = "tile"
+
+[[window.normal.element]]
+type = "image"
+edges = [0, "end-38", 125, "end"]
+normal = { file = "playlist.svg", area = [0, 74, 125, 38] }
+
+[[window.normal.element]]
+type = "image"
+edges = ["end-225", "end-38", "end-150", "end"]
+normal = { file = "playlist.svg", area = [127, 74, 75, 38] }
+min_width = 350
+
+[[window.normal.element]]
+type = "image"
+edges = ["end-150", "end-38", "end", "end"]
+normal = { file = "playlist.svg", area = [25, 0, 150, 38] }
+
+[[window.normal.element]]
+type = "drag"
+edges = [0, 0, "end", 20]
+double = "toggle-pl-shade"
+cursor = "ptbar"
+
+[[window.normal.element]]
+type = "list"
+edges = [12, 20, "end-20", "end-38"]
+menu = "playlist-row"
+
+[[window.normal.element]]
+type = "list-scroll"
+edges = ["end-15", 20, "end-7", "end-38"]
+thumb = { normal = { file = "playlist.svg", area = [240, 154, 8, 18] }, pressed = { file = "playlist.svg", area = [250, 154, 8, 18] } }
+cursor = "pvscroll"
+
+[[window.normal.element]]
+type = "text"
+edges = ["end-143", "end-28", "end-58", "end-22"]
+text = "playlist-time"
+
+[[window.normal.element]]
+type = "text"
+edges = ["end-82", "end-14", "end-52", "end-8"]
+text = "playlist-clock"
+hide = "stopped"
+
+[[window.normal.element]]
+type = "vis"
+edges = ["end-222", "end-28", "end-150", "end-10"]
+min_width = 350
+
+[[window.normal.element]]
+type = "resize"
+edges = ["end-20", "end-20", "end", "end"]
+cursor = "psize"
+
+[[window.normal.element]]
+type = "button"
+edges = ["end-144", "end-16", "end-136", "end-7"]
+click = "previous"
+
+[[window.normal.element]]
+type = "button"
+edges = ["end-136", "end-16", "end-128", "end-7"]
+click = "play"
+
+[[window.normal.element]]
+type = "button"
+edges = ["end-128", "end-16", "end-119", "end-7"]
+click = "pause"
+
+[[window.normal.element]]
+type = "button"
+edges = ["end-119", "end-16", "end-111", "end-7"]
+click = "stop"
+
+[[window.normal.element]]
+type = "button"
+edges = ["end-111", "end-16", "end-103", "end-7"]
+click = "next"
+
+[[window.normal.element]]
+type = "button"
+edges = ["end-102", "end-16", "end-93", "end-7"]
+click = "open-file"
+
+[[window.normal.element]]
+type = "popup"
+edges = [14, "end-30", 39, "end-12"]
+item = [{ normal = { file = "playlist.svg", area = [216, 134, 22, 18] }, pressed = { file = "playlist.svg", area = [240, 134, 22, 18] }, click = "pl-add-files" }, { normal = { file = "playlist.svg", area = [240, 114, 22, 18] }, pressed = { file = "playlist.svg", area = [0, 134, 22, 18] }, click = "pl-add-folder" }, { normal = { file = "playlist.svg", area = [0, 114, 22, 18] }, pressed = { file = "playlist.svg", area = [24, 114, 22, 18] }, click = "pl-add-url" }]
+bar = { file = "playlist.svg", area = [5, 0, 3, 54], offset = [-3, -36] }
+
+[[window.normal.element]]
+type = "popup"
+edges = [43, "end-30", 68, "end-12"]
+item = [{ normal = { file = "playlist.svg", area = [192, 154, 22, 18] }, pressed = { file = "playlist.svg", area = [216, 154, 22, 18] }, menu_release = "playlist-remove-misc" }, { normal = { file = "playlist.svg", area = [0, 154, 22, 18] }, pressed = { file = "playlist.svg", area = [24, 154, 22, 18] }, click = "pl-remove-selected" }, { normal = { file = "playlist.svg", area = [24, 134, 22, 18] }, pressed = { file = "playlist.svg", area = [48, 134, 22, 18] }, click = "pl-crop-selected" }, { normal = { file = "playlist.svg", area = [48, 114, 22, 18] }, pressed = { file = "playlist.svg", area = [72, 114, 22, 18] }, click = "clear-playlist" }]
+bar = { file = "playlist.svg", area = [0, 0, 3, 72], offset = [-3, -54] }
+
+[[window.normal.element]]
+type = "popup"
+edges = [72, "end-30", 97, "end-12"]
+item = [{ normal = { file = "playlist.svg", area = [48, 154, 22, 18] }, pressed = { file = "playlist.svg", area = [72, 154, 22, 18] }, click = "select-all" }, { normal = { file = "playlist.svg", area = [72, 134, 22, 18] }, pressed = { file = "playlist.svg", area = [96, 134, 22, 18] }, click = "select-none" }, { normal = { file = "playlist.svg", area = [96, 114, 22, 18] }, pressed = { file = "playlist.svg", area = [120, 114, 22, 18] }, click = "invert-selection" }]
+bar = { file = "playlist.svg", area = [10, 0, 3, 54], offset = [-3, -36] }
+
+[[window.normal.element]]
+type = "popup"
+edges = [101, "end-30", 126, "end-12"]
+item = [{ normal = { file = "playlist.svg", area = [96, 154, 22, 18] }, pressed = { file = "playlist.svg", area = [120, 154, 22, 18] }, menu_release = "playlist-misc" }, { normal = { file = "playlist.svg", area = [120, 134, 22, 18] }, pressed = { file = "playlist.svg", area = [144, 134, 22, 18] }, click = "file-info" }, { normal = { file = "playlist.svg", area = [144, 114, 22, 18] }, pressed = { file = "playlist.svg", area = [168, 114, 22, 18] }, menu_release = "playlist-sort" }]
+bar = { file = "playlist.svg", area = [15, 0, 3, 54], offset = [-3, -36] }
+
+[[window.normal.element]]
+type = "popup"
+edges = ["end-44", "end-30", "end-22", "end-12"]
+item = [{ normal = { file = "playlist.svg", area = [144, 154, 22, 18] }, pressed = { file = "playlist.svg", area = [168, 154, 22, 18] }, click = "playlist-open" }, { normal = { file = "playlist.svg", area = [168, 134, 22, 18] }, pressed = { file = "playlist.svg", area = [192, 134, 22, 18] }, click = "playlist-save" }, { normal = { file = "playlist.svg", area = [192, 114, 22, 18] }, pressed = { file = "playlist.svg", area = [216, 114, 22, 18] }, click = "clear-playlist" }]
+bar = { file = "playlist.svg", area = [20, 0, 3, 54], offset = [-3, -36] }
+
+[window.shade]
+size = [275, 14]
+resize_step = [25, 0]
+cursor = "pwsnorm"
+shade_bar = "playlist"
+
+[[window.bar_button]]
+type = "toggle"
+rect = [14, 3, 9, 9]
+corner = "right"
+flag = "shaded"
+normal = { file = "title/buttons.svg", area = [88, 0, 9, 9] }
+pressed = { file = "title/buttons.svg", area = [99, 0, 9, 9] }
+on = { file = "title/buttons.svg", area = [110, 0, 9, 9] }
+on_pressed = { file = "title/buttons.svg", area = [121, 0, 9, 9] }
+click = "toggle-pl-shade"
+gap = [1, 0]
+cursor = "pwinbut"
+
+[[window.bar_button]]
+type = "button"
+rect = [4, 3, 9, 9]
+corner = "right"
+normal = { file = "title/buttons.svg", area = [44, 0, 9, 9] }
+pressed = { file = "title/buttons.svg", area = [77, 0, 9, 9] }
+click = "toggle-playlist-window"
+cursor = "pclose"
+tip = "Close"
+
+# --- the media library, in the playlist's frame ---
+
+[[window]]
+id = "library"
 placement = "docked"
 empty_press = "nothing"
 wheel_scrolls_list = true
@@ -1306,31 +2215,27 @@ wheel_scrolls_list = true
 size = [400, 232]
 resize_step = [25, 29]
 cursor = "pnormal"
+title_bar = "title"
+title_letters = { normal = { file = "title/names.svg", area = [0, 16, 94, 14] }, inactive = { file = "title/names.svg", area = [96, 16, 94, 14] } }
 
 [[window.normal.element]]
 type = "image"
-rect = [0, 0, 25, 15]
-normal = { file = "sheets/pledit.svg", area = [0, 0, 25, 15] }
-inactive = { file = "sheets/pledit.svg", area = [0, 21, 25, 15] }
+rect = [0, 14, 25, 1]
+normal = { file = "playlist.svg", area = [0, 174, 25, 1] }
+inactive = { file = "playlist.svg", area = [81, 174, 25, 1] }
 
 [[window.normal.element]]
 type = "image"
-edges = [25, 0, "end-25", 15]
-normal = { file = "sheets/pledit.svg", area = [127, 0, 25, 15] }
-inactive = { file = "sheets/pledit.svg", area = [127, 21, 25, 15] }
+edges = [25, 14, "end-25", 15]
+normal = { file = "playlist.svg", area = [27, 174, 25, 1] }
+inactive = { file = "playlist.svg", area = [108, 174, 25, 1] }
 fill = "tile"
 
 [[window.normal.element]]
 type = "image"
-edges = ["end-25", 0, "end", 15]
-normal = { file = "ml/title-right.svg", area = [0, 0, 25, 15] }
-inactive = { file = "ml/title-right.svg", area = [0, 21, 25, 15] }
-
-[[window.normal.element]]
-type = "image"
-edges = ["center-50", 0, "center+50", 15]
-normal = { file = "ml/title.svg", area = [0, 0, 100, 15] }
-inactive = { file = "ml/title.svg", area = [0, 21, 100, 15] }
+edges = ["end-25", 14, "end", 15]
+normal = { file = "playlist.svg", area = [54, 174, 25, 1] }
+inactive = { file = "playlist.svg", area = [135, 174, 25, 1] }
 
 [[window.normal.element]]
 type = "image"
@@ -1351,13 +2256,13 @@ normal = "ml/strip-right.svg"
 [[window.normal.element]]
 type = "image"
 edges = [6, 63, 8, "end-52"]
-normal = { file = "sheets/pledit.svg", area = [10, 42, 2, 29] }
+normal = { file = "playlist.svg", area = [263, 74, 2, 29] }
 fill = "tile"
 
 [[window.normal.element]]
 type = "image"
 edges = ["end-20", 63, "end", "end-52"]
-normal = { file = "sheets/pledit.svg", area = [31, 42, 20, 29] }
+normal = { file = "playlist.svg", area = [231, 74, 20, 29] }
 fill = "tile"
 
 [[window.normal.element]]
@@ -1384,7 +2289,7 @@ normal = "ml/bottom-left.svg"
 [[window.normal.element]]
 type = "image"
 edges = [6, "end-38", "end-20", "end"]
-normal = { file = "sheets/pledit.svg", area = [179, 0, 25, 38] }
+normal = { file = "playlist.svg", area = [204, 74, 25, 38] }
 fill = "tile"
 
 [[window.normal.element]]
@@ -1395,52 +2300,37 @@ normal = "ml/bottom-right.svg"
 [[window.normal.element]]
 type = "image"
 edges = [0, 15, 6, "end-7"]
-normal = { file = "sheets/pledit.svg", area = [0, 42, 6, 29] }
+normal = { file = "playlist.svg", area = [253, 74, 6, 29] }
 fill = "tile"
 
 [[window.normal.element]]
 type = "image"
 edges = ["end-6", 15, "end", "end-7"]
-normal = { file = "sheets/pledit.svg", area = [45, 42, 6, 29] }
+normal = { file = "playlist.svg", area = [245, 74, 6, 29] }
 fill = "tile"
 
 [[window.normal.element]]
 type = "drag"
-edges = [0, 0, "end-22", 18]
+edges = [0, 0, "end", 18]
 double = "toggle-library-maximize"
 cursor = "ptbar"
 
 [[window.normal.element]]
-type = "button"
-edges = ["end-20", 3, "end-11", 12]
-pressed = { file = "ml/max-pressed.svg", area = [1, 0, 9, 9] }
-click = "toggle-library-maximize"
-tip = "Maximize"
-
-[[window.normal.element]]
-type = "button"
-edges = ["end-11", 3, "end-2", 12]
-pressed = { file = "sheets/pledit.svg", area = [52, 42, 9, 9] }
-click = "toggle-library-window"
-cursor = "pclose"
-tip = "Close"
-
-[[window.normal.element]]
 type = "image"
 rect = [16, 25, 9, 9]
-normal = { file = "sheets/playpaus.svg", area = [0, 0, 9, 9] }
+normal = { file = "main.svg", area = [120, 165, 9, 9] }
 show = "playing"
 
 [[window.normal.element]]
 type = "image"
 rect = [16, 25, 9, 9]
-normal = { file = "sheets/playpaus.svg", area = [9, 0, 9, 9] }
+normal = { file = "main.svg", area = [131, 165, 9, 9] }
 show = "paused"
 
 [[window.normal.element]]
 type = "image"
 rect = [16, 25, 9, 9]
-normal = { file = "sheets/playpaus.svg", area = [18, 0, 9, 9] }
+normal = { file = "main.svg", area = [142, 165, 9, 9] }
 show = "stopped"
 
 [[window.normal.element]]
@@ -1486,29 +2376,29 @@ menu = "vis"
 type = "library"
 edges = [8, 63, "end-7", "end-52"]
 menu = "library"
-thumb = { normal = { file = "sheets/pledit.svg", area = [52, 53, 8, 18] }, pressed = { file = "sheets/pledit.svg", area = [61, 53, 8, 18] } }
+thumb = { normal = { file = "playlist.svg", area = [240, 154, 8, 18] }, pressed = { file = "playlist.svg", area = [250, 154, 8, 18] } }
 
 [[window.normal.element]]
 type = "image"
 edges = [6, "end-49", 12, "end-41"]
-normal = { file = "sheets/posbar.svg", area = [0, 1, 6, 8] }
+normal = { file = "controls/position.svg", area = [0, 1, 6, 8] }
 
 [[window.normal.element]]
 type = "image"
 edges = [12, "end-49", "end-12", "end-41"]
-normal = { file = "sheets/posbar.svg", area = [100, 1, 8, 8] }
+normal = { file = "controls/position.svg", area = [100, 1, 8, 8] }
 fill = "tile"
 
 [[window.normal.element]]
 type = "image"
 edges = ["end-12", "end-49", "end-6", "end-41"]
-normal = { file = "sheets/posbar.svg", area = [242, 1, 6, 8] }
+normal = { file = "controls/position.svg", area = [242, 1, 6, 8] }
 
 [[window.normal.element]]
 type = "slider"
 edges = [6, "end-49", "end-6", "end-41"]
 value = "position"
-thumb = { normal = { file = "sheets/posbar.svg", area = [248, 1, 29, 8] }, pressed = { file = "sheets/posbar.svg", area = [278, 1, 29, 8] } }
+thumb = { normal = { file = "controls/position.svg", area = [250, 1, 29, 8] }, pressed = { file = "controls/position.svg", area = [0, 13, 29, 8] } }
 thumb_len = 29
 live = false
 show = "seekable"
@@ -1518,7 +2408,7 @@ menu = "seek"
 [[window.normal.element]]
 type = "image"
 edges = [11, "end-31", 105, "end-19"]
-normal = { file = "sheets/pledit.svg", area = [130, 79, 94, 12] }
+normal = { file = "playlist.svg", area = [29, 7, 94, 12] }
 
 [[window.normal.element]]
 type = "text"
@@ -1533,8 +2423,8 @@ normal = "ml/transport.svg"
 [[window.normal.element]]
 type = "button"
 edges = ["center-71", "end-31", "center-48", "end-13"]
-normal = { file = "sheets/cbuttons.svg", area = [0, 0, 23, 18] }
-pressed = { file = "sheets/cbuttons.svg", area = [0, 18, 23, 18] }
+normal = { file = "controls/transport.svg", area = [0, 0, 23, 18] }
+pressed = { file = "controls/transport.svg", area = [100, 0, 23, 18] }
 click = "previous"
 shift = "back5s"
 ctrl = "start-of-list"
@@ -1544,8 +2434,8 @@ tip = "Previous"
 [[window.normal.element]]
 type = "button"
 edges = ["center-48", "end-31", "center-25", "end-13"]
-normal = { file = "sheets/cbuttons.svg", area = [23, 0, 23, 18] }
-pressed = { file = "sheets/cbuttons.svg", area = [23, 18, 23, 18] }
+normal = { file = "controls/transport.svg", area = [25, 0, 23, 18] }
+pressed = { file = "controls/transport.svg", area = [125, 0, 23, 18] }
 click = "library-play"
 shift = "open-file"
 ctrl = "open-url"
@@ -1555,8 +2445,8 @@ tip = "Play the picked track"
 [[window.normal.element]]
 type = "button"
 edges = ["center-25", "end-31", "center-2", "end-13"]
-normal = { file = "sheets/cbuttons.svg", area = [46, 0, 23, 18] }
-pressed = { file = "sheets/cbuttons.svg", area = [46, 18, 23, 18] }
+normal = { file = "controls/transport.svg", area = [50, 0, 23, 18] }
+pressed = { file = "controls/transport.svg", area = [150, 0, 23, 18] }
 click = "pause"
 menu = "pause"
 tip = "Pause"
@@ -1564,8 +2454,8 @@ tip = "Pause"
 [[window.normal.element]]
 type = "button"
 edges = ["center-2", "end-31", "center+21", "end-13"]
-normal = { file = "sheets/cbuttons.svg", area = [69, 0, 23, 18] }
-pressed = { file = "sheets/cbuttons.svg", area = [69, 18, 23, 18] }
+normal = { file = "controls/transport.svg", area = [75, 0, 23, 18] }
+pressed = { file = "controls/transport.svg", area = [175, 0, 23, 18] }
 click = "stop"
 shift = "stop-fadeout"
 ctrl = "stop-after-current"
@@ -1575,8 +2465,8 @@ tip = "Stop"
 [[window.normal.element]]
 type = "button"
 edges = ["center+21", "end-31", "center+43", "end-13"]
-normal = { file = "sheets/cbuttons.svg", area = [92, 0, 22, 18] }
-pressed = { file = "sheets/cbuttons.svg", area = [92, 18, 22, 18] }
+normal = { file = "controls/transport.svg", area = [200, 0, 22, 18] }
+pressed = { file = "controls/transport.svg", area = [224, 0, 22, 18] }
 click = "next"
 shift = "fwd5s"
 ctrl = "end-of-list"
@@ -1586,8 +2476,8 @@ tip = "Next"
 [[window.normal.element]]
 type = "button"
 edges = ["center+49", "end-30", "center+71", "end-14"]
-normal = { file = "sheets/cbuttons.svg", area = [114, 0, 22, 16] }
-pressed = { file = "sheets/cbuttons.svg", area = [114, 16, 22, 16] }
+normal = { file = "controls/transport.svg", area = [248, 0, 22, 16] }
+pressed = { file = "controls/transport.svg", area = [0, 20, 22, 16] }
 click = "open-file"
 shift = "open-folder"
 ctrl = "open-url"
@@ -1598,8 +2488,8 @@ tip = "Open"
 type = "slider"
 edges = ["end-120", "end-28", "end-52", "end-15"]
 value = "volume"
-track = { file = "sheets/volume.svg", first = [0, 0, 68, 13], step = [0, 15], count = 28 }
-thumb = { normal = { file = "sheets/volume.svg", area = [15, 422, 14, 11], offset = [0, 1] }, pressed = { file = "sheets/volume.svg", area = [0, 422, 14, 11], offset = [0, 1] } }
+track = { file = "controls/volume.svg", first = [0, 0, 68, 13], step = [0, 15], count = 28 }
+thumb = { normal = { file = "controls/volume.svg", area = [86, 0, 14, 11], offset = [0, 1] }, pressed = { file = "controls/volume.svg", area = [70, 0, 14, 11], offset = [0, 1] } }
 thumb_len = 14
 reset = 200
 wheel_step = 8
@@ -1621,3 +2511,106 @@ tip = "Library Menu"
 type = "resize"
 edges = ["end-20", "end-20", "end", "end"]
 cursor = "psize"
+
+[[window.bar_button]]
+type = "button"
+rect = [14, 3, 9, 9]
+corner = "right"
+gap = [1, 0]
+normal = { file = "title/buttons.svg", area = [0, 0, 9, 9] }
+pressed = { file = "title/buttons.svg", area = [11, 0, 9, 9] }
+click = "toggle-library-maximize"
+tip = "Maximize"
+
+[[window.bar_button]]
+type = "button"
+rect = [4, 3, 9, 9]
+corner = "right"
+normal = { file = "title/buttons.svg", area = [44, 0, 9, 9] }
+pressed = { file = "title/buttons.svg", area = [77, 0, 9, 9] }
+click = "toggle-library-window"
+cursor = "pclose"
+tip = "Close"
+
+[[window]]
+id = "plugin"
+placement = "docked"
+empty_press = "nothing"
+
+[window.normal]
+size = [100, 80]
+resize_step = [1, 1]
+cursor = "pnormal"
+title_bar = "title"
+
+[[window.normal.element]]
+type = "image"
+rect = [0, 14, 5, 15]
+normal = { file = "playlist.svg", area = [0, 174, 5, 1] }
+inactive = { file = "playlist.svg", area = [81, 174, 5, 1] }
+
+[[window.normal.element]]
+type = "image"
+edges = [5, 14, "end-7", 15]
+normal = { file = "playlist.svg", area = [27, 174, 25, 1] }
+inactive = { file = "playlist.svg", area = [108, 174, 25, 1] }
+fill = "tile"
+
+[[window.normal.element]]
+type = "image"
+edges = ["end-7", 14, "end", 15]
+normal = { file = "playlist.svg", area = [72, 174, 7, 1] }
+inactive = { file = "playlist.svg", area = [153, 174, 7, 1] }
+
+[[window.normal.element]]
+type = "image"
+edges = [0, 15, 5, "end-7"]
+normal = { file = "playlist.svg", area = [253, 74, 5, 29] }
+fill = "tile"
+
+[[window.normal.element]]
+type = "image"
+edges = ["end-7", 15, "end", "end-7"]
+normal = { file = "playlist.svg", area = [244, 74, 7, 29] }
+fill = "tile"
+
+[[window.normal.element]]
+type = "image"
+edges = [0, "end-7", 5, "end"]
+normal = { file = "playlist.svg", area = [0, 105, 5, 7] }
+
+[[window.normal.element]]
+type = "image"
+edges = [5, "end-7", "end-25", "end"]
+normal = { file = "playlist.svg", area = [204, 105, 25, 7] }
+fill = "tile"
+
+[[window.normal.element]]
+type = "image"
+edges = ["end-25", "end-7", "end", "end"]
+normal = { file = "playlist.svg", area = [150, 31, 25, 7] }
+
+[[window.normal.element]]
+type = "drag"
+edges = [0, 0, "end-15", 14]
+cursor = "ptbar"
+
+[[window.normal.element]]
+type = "content"
+edges = [5, 15, "end-7", "end-7"]
+
+[[window.normal.element]]
+type = "resize"
+edges = ["end-10", "end-10", "end", "end"]
+cursor = "psize"
+
+[[window.bar_button]]
+type = "button"
+rect = [4, 3, 9, 9]
+corner = "right"
+gap = [1, 0]
+normal = { file = "title/buttons.svg", area = [44, 0, 9, 9] }
+pressed = { file = "title/buttons.svg", area = [77, 0, 9, 9] }
+click = "close-window"
+cursor = "pclose"
+tip = "Close"

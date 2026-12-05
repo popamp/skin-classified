@@ -1,23 +1,42 @@
-"""The windows skin.toml lays out itself: the main window's bar view and the media library."""
+"""The windows of Classified: the classic ones from classic14.py on the shared title bar, the main window's bar view
+and the media library."""
 from art_bar import BAR_BUTTON, BUTTON_INSET, BAR_H, BAR_LEFT, BAR_MIN, BAR_RIGHT, CLOCK, DISPLAY_X, GROOVE_Y, PLAY_MODES_AT
 from art_main import PLAY_MODES, REPEAT_SPRITE, SHUFFLE_SPRITE
+from art_pl import TITLE_SPAN, TITLE_TEXT
+from art_title import EDGE, NAMES, SHADE_TRANSPORT, name_plate
+from classic14 import TITLE_H, Classic, Look
+from lettering import spaced_like
 import art_ml as ml
 
-BAR_WINDOW = f"""
-# --- the main window's bar view, from the sheets above ---
 
-[[window]]
-key = "main"
+def name_ink(window):
+    """A window's name and its ink's width: the library's spaced as the playlist's name is."""
+    text, ink = NAMES[window]
+    if not ink:
+        left, right = spaced_like(text, TITLE_TEXT, *TITLE_SPAN)
+        ink = right - left
+    return text, ink
 
+
+# The other windows' names on pictures of the main title's ground: window: (drawing, x, width)
+NAME_PLATES = {window: name_plate(*name_ink(window)) for window in NAMES}
+
+# The title bar's pieces on the titlebar sheet, POPAMP's plate and the other windows' names (see classic14.Look)
+LOOK = Look(sheet=lambda name: f"sheets/{name}.svg", left=3, right=2, plain=30, fill=46, menu_gap=4, min_gap=1,
+            edge=EDGE, plugin_frame=(5, 7, 1, 7), shade_transport=SHADE_TRANSPORT,
+            pl_shade_well=(78, 90, 158, 2),
+            plates={"main": (139, 51)}, names={w: (f"name-{w}", x, nw, 0, 15) for w, (_, x, nw) in NAME_PLATES.items()})
+
+BAR_VIEW = f"""
 [window.bar]
 edge = "bottom"
 size = [{BAR_MIN}, {BAR_H}]"""
 
 LIBRARY_WINDOW = """
-# --- the media library, in the playlist's frame from the sheets above ---
+# --- the media library, in the playlist's frame ---
 
 [[window]]
-key = "library"
+id = "library"
 placement = "docked"
 empty_press = "nothing"
 wheel_scrolls_list = true
@@ -124,30 +143,26 @@ def bar_window():
     e += play_mode(repeat, REPEAT_SPRITE, "repeat", "toggle-repeat", menu="repeat")
     e += element("button", (end(BAR_RIGHT - BUTTON_INSET - b), mid, end(BAR_RIGHT - BUTTON_INSET), mid + b), normal=bar_area(b, 0), pressed=bar_area(b, b),
                  click="exit", tip="Close")  # fmt: skip
-    return [BAR_WINDOW, *e]
+    return [BAR_VIEW, *e]
 
 
 FRAME = ml.FRAME
 RIM = 2  # the list's left rim in the playlist's side
 
 
-def library_window(title_width):
-    """The media library as TOML: the playlist's frame with a title of its own, the display with the visualizer
-    under the title, the position bar over the bottom and the transport in the bottom's middle."""
+def library_window(classic):
+    """The media library as TOML: the playlist's frame under the shared title bar with a name of its own, the
+    display with the visualizer under the title, the position bar over the bottom and the transport in the
+    bottom's middle."""
     pl = lambda x, y, w, h: area("pledit", x, y, w, h)
-    ml_area = lambda name, x, y, w, h: {"file": f"ml/{name}.svg", "area": [x, y, w, h]}
-    rows = ml.TITLE_ROWS
-    focus = lambda x: {"normal": pl(x, 0, 25, rows), "inactive": pl(x, 21, 25, rows)}
     v, top, bottom = "normal", ml.LIST_TOP, f"end-{38 + ml.SEEK_H}"
-    e = [LIBRARY_WINDOW]
-    e += element("image", (0, 0, 25, rows), v, **focus(0))
-    e += element("image", (25, 0, "end-25", rows), v, **focus(127), fill="tile")
-    e += element("image", ("end-25", 0, "end", rows), v, normal=ml_area("title-right", 0, 0, 25, rows),
-                 inactive=ml_area("title-right", 0, 21, 25, rows))  # fmt: skip
-    half = title_width // 2
-    title = {"file": "ml/title.svg"}
-    e += element("image", (f"center-{half}", 0, f"center+{title_width - half}", rows), v,
-                 normal=title | {"area": [0, 0, title_width, rows]}, inactive=title | {"area": [0, 21, title_width, rows]})  # fmt: skip
+    e = [LIBRARY_WINDOW, *classic.letters("library")]
+    # the title's last row, the playlist's under the bar, and the display under it
+    rows = ml.TITLE_ROWS - TITLE_H
+    focus = lambda x: {"normal": pl(x, TITLE_H, 25, rows), "inactive": pl(x, 21 + TITLE_H, 25, rows)}
+    e += element("image", (0, TITLE_H, 25, rows), v, **focus(0))
+    e += element("image", (25, TITLE_H, "end-25", ml.TITLE_ROWS), v, **focus(127), fill="tile")
+    e += element("image", ("end-25", TITLE_H, "end", ml.TITLE_ROWS), v, **focus(153))
     e += three("strip", ml.STRIP_TOP, ml.STRIP_H, v)
     # the list's left rim from the playlist's side, right inside the frame as the list's right end is
     e += element("image", (FRAME, top, FRAME + RIM, bottom), v, normal=pl(12 - RIM, 42, RIM, 29), fill="tile")
@@ -161,18 +176,24 @@ def library_window(title_width):
     # so the frame runs on along the display and the position bar as it does along the list
     e += element("image", (0, ml.STRIP_TOP, FRAME, "end-7"), v, normal=pl(0, 42, FRAME, 29), fill="tile")
     e += element("image", (f"end-{FRAME}", ml.STRIP_TOP, "end", "end-7"), v, normal=pl(51 - FRAME, 42, FRAME, 29), fill="tile")
-    e += element("drag", (0, 0, "end-22", ml.STRIP_TOP + ml.WELL_TOP), v, double="toggle-library-maximize", cursor="ptbar")
-    e += element("button", ("end-20", 3, "end-11", 12), v, pressed=ml_area("max-pressed", 1, 0, 9, 9),
-                 click="toggle-library-maximize", tip="Maximize")  # fmt: skip
-    e += element("button", ("end-11", 3, "end-2", 12), v, pressed=pl(52, 42, 9, 9), click="toggle-library-window",
-                 cursor="pclose", tip="Close")  # fmt: skip
+    e += element("drag", (0, 0, "end", ml.STRIP_TOP + ml.WELL_TOP), v, double="toggle-library-maximize", cursor="ptbar")
     e += display(v)
     thumb = {"normal": pl(52, 53, 8, 18), "pressed": pl(61, 53, 8, 18)}
     e += element("library", (FRAME + RIM, top, "end-7", bottom), v, menu="library", thumb=thumb)
     e += seek_bar(v)
     e += bottom_controls(v)
     e += element("resize", ("end-20", "end-20", "end", "end"), v, cursor="psize")
+    maximize = {"normal": {"file": "title/maximize.svg", "area": [9, 0, 9, 9]}, "pressed": {"file": "title/maximize.svg", "area": [9, 9, 9, 9]}}
+    e += classic.bar_button(maximize, 12, gap=classic.gap(), click="toggle-library-maximize", tip="Maximize")
+    e += classic.close("toggle-library-window", "pclose")
     return e
+
+
+def windows():
+    """Every window, its bars and its shade bars."""
+    classic = Classic(LOOK)
+    return [*classic.title_bar(), *classic.shade_bars(), *classic.main_window(bar_window()), *classic.eq_window(),
+            *classic.playlist_window(), *library_window(classic), *classic.plugin_window()]
 
 
 def three(name, top, h, v):

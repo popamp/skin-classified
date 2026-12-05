@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="26" viewBox="0 0 280 26">
+<defs>
+<linearGradient id="eqmain-p92" gradientUnits="userSpaceOnUse" x1="0.00" y1="149.00" x2="0.00" y2="164.00"><stop class="tone-314-stop" offset="0.000" stop-color="#4a4a56" /><stop class="tone-314-stop" offset="0.067" stop-color="#4a4a56" /><stop class="tone-561-stop" offset="0.067" stop-color="#868698" /><stop class="tone-561-stop" offset="0.133" stop-color="#868698" /><stop class="tone-176-stop" offset="0.133" stop-color="#2a2a30" /><stop class="tone-227-stop" offset="0.867" stop-color="#36363e" /><stop class="tone-118-stop" offset="0.867" stop-color="#1c1c20" /><stop class="tone-118-stop" offset="0.933" stop-color="#1c1c20" /><stop offset="0.933" stop-color="#00c6ff" /><stop offset="1.000" stop-color="#00c6ff" /></linearGradient>
+
+<linearGradient id="eqmain-p105" gradientUnits="userSpaceOnUse" x1="224.00" y1="0.00" x2="268.00" y2="0.00"><stop class="tone-573-stop" offset="0.000" stop-color="#89889c" /><stop class="tone-573-stop" offset="0.023" stop-color="#89889c" /><stop class="tone-220b-stop" offset="0.023" stop-color="#38363a" /><stop class="tone-220b-stop" offset="0.045" stop-color="#38363a" /><stop offset="0.045" stop-color="#000000" /><stop offset="0.091" stop-color="#000000" /><stop offset="0.091" stop-color="#403d3a" /><stop offset="0.114" stop-color="#403d3a" /><stop offset="0.114" stop-color="#2b2927" /><stop offset="0.159" stop-color="#2d2b28" /><stop offset="0.159" stop-color="#000000" /><stop offset="0.182" stop-color="#000000" /><stop offset="0.182" stop-color="#2f2d2a" /><stop offset="0.273" stop-color="#312f2c" /><stop offset="0.273" stop-color="#000000" /><stop offset="0.295" stop-color="#000000" /><stop offset="0.295" stop-color="#33312e" /><stop offset="0.341" stop-color="#33312e" /><stop offset="0.341" stop-color="#000000" /><stop offset="0.364" stop-color="#000000" /><stop offset="0.364" stop-color="#353330" /><stop offset="0.386" stop-color="#353330" /><stop offset="0.386" stop-color="#000000" /><stop offset="0.477" stop-color="#000000" /><stop offset="0.477" stop-color="#3b3835" /><stop offset="0.500" stop-color="#3b3835" /><stop offset="0.500" stop-color="#000000" /><stop offset="0.568" stop-color="#000000" /><stop offset="0.568" stop-color="#3f3c39" /><stop offset="0.614" stop-color="#3f3c39" /><stop offset="0.614" stop-color="#000000" /><stop offset="0.705" stop-color="#000000" /><stop offset="0.705" stop-color="#46433f" /><stop offset="0.750" stop-color="#474440" /><stop offset="0.750" stop-color="#000000" /><stop offset="0.773" stop-color="#000000" /><stop offset="0.773" stop-color="#494642" /><stop offset="0.818" stop-color="#4a4743" /><stop offset="0.818" stop-color="#000000" /><stop offset="0.886" stop-color="#000000" /><stop offset="0.886" stop-color="#484541" /><stop offset="0.909" stop-color="#484541" /><stop offset="0.909" stop-color="#353330" /><stop offset="0.932" stop-color="#353330" /><stop offset="0.932" stop-color="#191816" /><stop offset="0.955" stop-color="#191816" /><stop offset="0.955" stop-color="#050504" /><stop offset="0.977" stop-color="#050504" /><stop offset="0.977" stop-color="#b6b0b1" /><stop offset="1.000" stop-color="#b6b0b1" /></linearGradient>
+
+<linearGradient id="eqmain-p106" gradientUnits="userSpaceOnUse" x1="257.30" y1="95.24" x2="290.78" y2="107.64"><stop offset="0.000" stop-color="#514e49" /><stop offset="1.000" stop-color="#9c948d" /></linearGradient>
+
+<linearGradient id="eqmain-p107" gradientUnits="userSpaceOnUse" x1="238.93" y1="146.95" x2="266.63" y2="163.99"><stop offset="0.000" stop-color="#ada59d" /><stop offset="1.000" stop-color="#f5eade" /></linearGradient>
+
+<linearGradient id="eqmain-p108" gradientUnits="userSpaceOnUse" x1="255.21" y1="91.65" x2="289.95" y2="104.12"><stop offset="0.000" stop-color="#76716b" /><stop offset="1.000" stop-color="#eae0d5" /></linearGradient>
+
+<clipPath id="controls-eq-buttons-c0"><rect x="0" y="0" width="44" height="12" /></clipPath>
+<linearGradient id="eqmain-p109" gradientUnits="userSpaceOnUse" x1="-30.17" y1="62.83" x2="-20.08" y2="41.80"><stop offset="0.000" stop-color="#151412" /><stop offset="1.000" stop-color="#272522" /></linearGradient>
+
+<linearGradient id="eqmain-p110" gradientUnits="userSpaceOnUse" x1="-1.27" y1="184.42" x2="-1.22" y2="177.17"><stop offset="0.000" stop-color="#181715" /><stop offset="1.000" stop-color="#6a6660" /></linearGradient>
+
+<linearGradient id="eqmain-p111" gradientUnits="userSpaceOnUse" x1="201.55" y1="-25.39" x2="237.62" y2="-29.94"><stop offset="0.000" stop-color="#5a5752" /><stop offset="1.000" stop-color="#847e78" /></linearGradient>
+
+<linearGradient id="eqmain-p112" gradientUnits="userSpaceOnUse" x1="-32.28" y1="102.87" x2="-27.79" y2="88.56"><stop offset="0.000" stop-color="#1f1e1c" /><stop offset="1.000" stop-color="#514d49" /></linearGradient>
+
+<clipPath id="controls-eq-buttons-c1"><rect x="46" y="0" width="44" height="12" /></clipPath>
+<linearGradient id="eqmain-p52" gradientUnits="userSpaceOnUse" x1="10.00" y1="0.00" x2="250.00" y2="0.00"><stop offset="0.000" stop-color="#000000" /><stop offset="0.004" stop-color="#000000" /><stop offset="0.004" stop-color="#aea69e" /><stop offset="0.008" stop-color="#aea69e" /><stop offset="0.008" stop-color="#79746e" /><stop offset="0.046" stop-color="#a19a92" /><stop offset="0.046" stop-color="#000000" /><stop offset="0.054" stop-color="#000000" /><stop offset="0.054" stop-color="#b0a8a0" /><stop offset="0.062" stop-color="#b6aea5" /><stop offset="0.062" stop-color="#000000" /><stop offset="0.067" stop-color="#000000" /><stop offset="0.067" stop-color="#c0b7ae" /><stop offset="0.075" stop-color="#c5bcb3" /><stop offset="0.075" stop-color="#000000" /><stop offset="0.079" stop-color="#000000" /><stop offset="0.079" stop-color="#cfc6bc" /><stop offset="0.087" stop-color="#d3cac0" /><stop offset="0.087" stop-color="#8c867f" /><stop offset="0.092" stop-color="#8c867f" /><stop offset="0.092" stop-color="#000000" /><stop offset="0.096" stop-color="#000000" /><stop offset="0.096" stop-color="#c0babd" /><stop offset="0.100" stop-color="#c0babd" /><stop class="tone-500-stop" offset="0.100" stop-color="#777788" /><stop class="tone-500-stop" offset="0.104" stop-color="#777788" /><stop class="tone-202b-stop" offset="0.104" stop-color="#333136" /><stop class="tone-202b-stop" offset="0.108" stop-color="#333136" /><stop offset="0.108" stop-color="#000000" /><stop offset="0.113" stop-color="#000000" /><stop offset="0.113" stop-color="#a59e96" /><stop offset="0.117" stop-color="#a59e96" /><stop offset="0.117" stop-color="#6a6560" /><stop offset="0.150" stop-color="#7f7973" /><stop offset="0.150" stop-color="#000000" /><stop offset="0.154" stop-color="#000000" /><stop offset="0.154" stop-color="#87817a" /><stop offset="0.163" stop-color="#8a847d" /><stop offset="0.163" stop-color="#000000" /><stop offset="0.167" stop-color="#000000" /><stop offset="0.167" stop-color="#918b84" /><stop offset="0.175" stop-color="#968f88" /><stop offset="0.175" stop-color="#000000" /><stop offset="0.183" stop-color="#000000" /><stop offset="0.183" stop-color="#a29b93" /><stop offset="0.196" stop-color="#aaa29a" /><stop offset="0.196" stop-color="#000000" /><stop offset="0.200" stop-color="#000000" /><stop offset="0.200" stop-color="#b2aaa2" /><stop offset="0.212" stop-color="#b9b1a8" /><stop offset="0.212" stop-color="#000000" /><stop offset="0.221" stop-color="#000000" /><stop offset="0.221" stop-color="#c5bcb3" /><stop offset="0.233" stop-color="#cdc4ba" /><stop offset="0.233" stop-color="#88827b" /><stop offset="0.237" stop-color="#88827b" /><stop offset="0.237" stop-color="#000000" /><stop offset="0.242" stop-color="#000000" /><stop offset="0.242" stop-color="#00c6ff" /><stop offset="0.246" stop-color="#00c6ff" /><stop offset="0.246" stop-color="#000000" /><stop offset="0.250" stop-color="#000000" /><stop offset="0.250" stop-color="#aea69e" /><stop offset="0.254" stop-color="#aea69e" /><stop offset="0.254" stop-color="#79746e" /><stop offset="0.292" stop-color="#a19a92" /><stop offset="0.292" stop-color="#000000" /><stop offset="0.300" stop-color="#000000" /><stop offset="0.300" stop-color="#b0a8a0" /><stop offset="0.308" stop-color="#b6aea5" /><stop offset="0.308" stop-color="#000000" /><stop offset="0.312" stop-color="#000000" /><stop offset="0.312" stop-color="#c0b7ae" /><stop offset="0.321" stop-color="#c5bcb3" /><stop offset="0.321" stop-color="#000000" /><stop offset="0.325" stop-color="#000000" /><stop offset="0.325" stop-color="#cfc6bc" /><stop offset="0.333" stop-color="#d3cac0" /><stop offset="0.333" stop-color="#8c867f" /><stop offset="0.338" stop-color="#8c867f" /><stop offset="0.338" stop-color="#000000" /><stop offset="0.342" stop-color="#000000" /><stop offset="0.342" stop-color="#c0babd" /><stop offset="0.346" stop-color="#c0babd" /><stop class="tone-500-stop" offset="0.346" stop-color="#777788" /><stop class="tone-500-stop" offset="0.350" stop-color="#777788" /><stop class="tone-202b-stop" offset="0.350" stop-color="#333136" /><stop class="tone-202b-stop" offset="0.354" stop-color="#333136" /><stop offset="0.354" stop-color="#000000" /><stop offset="0.358" stop-color="#000000" /><stop offset="0.358" stop-color="#a59e96" /><stop offset="0.362" stop-color="#a59e96" /><stop offset="0.362" stop-color="#6a6560" /><stop offset="0.396" stop-color="#7f7973" /><stop offset="0.396" stop-color="#000000" /><stop offset="0.400" stop-color="#000000" /><stop offset="0.400" stop-color="#87817a" /><stop offset="0.408" stop-color="#8a847d" /><stop offset="0.408" stop-color="#000000" /><stop offset="0.412" stop-color="#000000" /><stop offset="0.412" stop-color="#918b84" /><stop offset="0.421" stop-color="#968f88" /><stop offset="0.421" stop-color="#000000" /><stop offset="0.429" stop-color="#000000" /><stop offset="0.429" stop-color="#a29b93" /><stop offset="0.442" stop-color="#aaa29a" /><stop offset="0.442" stop-color="#000000" /><stop offset="0.446" stop-color="#000000" /><stop offset="0.446" stop-color="#b2aaa2" /><stop offset="0.458" stop-color="#b9b1a8" /><stop offset="0.458" stop-color="#000000" /><stop offset="0.467" stop-color="#000000" /><stop offset="0.467" stop-color="#c5bcb3" /><stop offset="0.479" stop-color="#cdc4ba" /><stop offset="0.479" stop-color="#88827b" /><stop offset="0.483" stop-color="#88827b" /><stop offset="0.483" stop-color="#000000" /><stop offset="0.487" stop-color="#000000" /><stop offset="0.487" stop-color="#00c6ff" /><stop offset="0.492" stop-color="#00c6ff" /><stop offset="0.492" stop-color="#000000" /><stop offset="0.500" stop-color="#000000" /><stop offset="0.500" stop-color="#534f4b" /><stop offset="0.504" stop-color="#534f4b" /><stop offset="0.504" stop-color="#363431" /><stop offset="0.508" stop-color="#363431" /><stop offset="0.508" stop-color="#7f7973" /><stop offset="0.529" stop-color="#847e78" /><stop offset="0.529" stop-color="#44413d" /><stop offset="0.537" stop-color="#474440" /><stop offset="0.537" stop-color="#000000" /><stop offset="0.542" stop-color="#000000" /><stop offset="0.542" stop-color="#4a4743" /><stop offset="0.550" stop-color="#4d4a46" /><stop offset="0.550" stop-color="#000000" /><stop offset="0.554" stop-color="#000000" /><stop offset="0.554" stop-color="#534f4b" /><stop offset="0.558" stop-color="#534f4b" /><stop offset="0.558" stop-color="#000000" /><stop offset="0.562" stop-color="#000000" /><stop offset="0.562" stop-color="#57534f" /><stop offset="0.567" stop-color="#57534f" /><stop offset="0.567" stop-color="#000000" /><stop offset="0.575" stop-color="#000000" /><stop offset="0.575" stop-color="#403d3a" /><stop offset="0.579" stop-color="#403d3a" /><stop offset="0.579" stop-color="#1e1d1b" /><stop offset="0.583" stop-color="#1e1d1b" /><stop offset="0.583" stop-color="#060605" /><stop offset="0.588" stop-color="#060605" /><stop offset="0.588" stop-color="#c0babd" /><stop offset="0.592" stop-color="#c0babd" /><stop class="tone-500-stop" offset="0.592" stop-color="#777788" /><stop class="tone-500-stop" offset="0.596" stop-color="#777788" /><stop class="tone-202b-stop" offset="0.596" stop-color="#333136" /><stop class="tone-202b-stop" offset="0.600" stop-color="#333136" /><stop offset="0.600" stop-color="#000000" /><stop offset="0.608" stop-color="#000000" /><stop offset="0.608" stop-color="#4f4b47" /><stop offset="0.613" stop-color="#4f4b47" /><stop offset="0.613" stop-color="#302e2b" /><stop offset="0.617" stop-color="#302e2b" /><stop offset="0.617" stop-color="#7a756f" /><stop offset="0.637" stop-color="#7e7872" /><stop offset="0.637" stop-color="#393633" /><stop offset="0.646" stop-color="#3a3734" /><stop offset="0.646" stop-color="#000000" /><stop offset="0.650" stop-color="#000000" /><stop offset="0.650" stop-color="#3d3a37" /><stop offset="0.658" stop-color="#3f3c39" /><stop offset="0.658" stop-color="#000000" /><stop offset="0.662" stop-color="#000000" /><stop offset="0.662" stop-color="#423f3c" /><stop offset="0.667" stop-color="#423f3c" /><stop offset="0.667" stop-color="#000000" /><stop offset="0.671" stop-color="#000000" /><stop offset="0.671" stop-color="#474440" /><stop offset="0.679" stop-color="#484541" /><stop offset="0.679" stop-color="#000000" /><stop offset="0.683" stop-color="#000000" /><stop offset="0.683" stop-color="#4b4844" /><stop offset="0.692" stop-color="#4d4a46" /><stop offset="0.692" stop-color="#000000" /><stop offset="0.696" stop-color="#000000" /><stop offset="0.696" stop-color="#524e4a" /><stop offset="0.704" stop-color="#534f4b" /><stop offset="0.704" stop-color="#000000" /><stop offset="0.708" stop-color="#000000" /><stop offset="0.708" stop-color="#56524e" /><stop offset="0.717" stop-color="#57534f" /><stop offset="0.717" stop-color="#000000" /><stop offset="0.721" stop-color="#000000" /><stop offset="0.721" stop-color="#3f3c39" /><stop offset="0.725" stop-color="#3f3c39" /><stop offset="0.725" stop-color="#1d1c1a" /><stop offset="0.729" stop-color="#1d1c1a" /><stop offset="0.729" stop-color="#060605" /><stop offset="0.733" stop-color="#060605" /><stop offset="0.733" stop-color="#00c6ff" /><stop offset="0.738" stop-color="#00c6ff" /><stop offset="0.738" stop-color="#000000" /><stop offset="0.746" stop-color="#000000" /><stop offset="0.746" stop-color="#534f4b" /><stop offset="0.750" stop-color="#534f4b" /><stop offset="0.750" stop-color="#363431" /><stop offset="0.754" stop-color="#363431" /><stop offset="0.754" stop-color="#7f7973" /><stop offset="0.775" stop-color="#847e78" /><stop offset="0.775" stop-color="#44413d" /><stop offset="0.783" stop-color="#474440" /><stop offset="0.783" stop-color="#000000" /><stop offset="0.787" stop-color="#000000" /><stop offset="0.787" stop-color="#4a4743" /><stop offset="0.796" stop-color="#4d4a46" /><stop offset="0.796" stop-color="#000000" /><stop offset="0.800" stop-color="#000000" /><stop offset="0.800" stop-color="#534f4b" /><stop offset="0.804" stop-color="#534f4b" /><stop offset="0.804" stop-color="#000000" /><stop offset="0.808" stop-color="#000000" /><stop offset="0.808" stop-color="#57534f" /><stop offset="0.812" stop-color="#57534f" /><stop offset="0.812" stop-color="#000000" /><stop offset="0.821" stop-color="#000000" /><stop offset="0.821" stop-color="#403d3a" /><stop offset="0.825" stop-color="#403d3a" /><stop offset="0.825" stop-color="#1e1d1b" /><stop offset="0.829" stop-color="#1e1d1b" /><stop offset="0.829" stop-color="#060605" /><stop offset="0.833" stop-color="#060605" /><stop offset="0.833" stop-color="#c0babd" /><stop offset="0.838" stop-color="#c0babd" /><stop class="tone-500-stop" offset="0.838" stop-color="#777788" /><stop class="tone-500-stop" offset="0.842" stop-color="#777788" /><stop class="tone-202b-stop" offset="0.842" stop-color="#333136" /><stop class="tone-202b-stop" offset="0.846" stop-color="#333136" /><stop offset="0.846" stop-color="#000000" /><stop offset="0.854" stop-color="#000000" /><stop offset="0.854" stop-color="#4f4b47" /><stop offset="0.858" stop-color="#4f4b47" /><stop offset="0.858" stop-color="#302e2b" /><stop offset="0.863" stop-color="#302e2b" /><stop offset="0.863" stop-color="#7a756f" /><stop offset="0.883" stop-color="#7e7872" /><stop offset="0.883" stop-color="#393633" /><stop offset="0.892" stop-color="#3a3734" /><stop offset="0.892" stop-color="#000000" /><stop offset="0.896" stop-color="#000000" /><stop offset="0.896" stop-color="#3d3a37" /><stop offset="0.904" stop-color="#3f3c39" /><stop offset="0.904" stop-color="#000000" /><stop offset="0.908" stop-color="#000000" /><stop offset="0.908" stop-color="#423f3c" /><stop offset="0.912" stop-color="#423f3c" /><stop offset="0.912" stop-color="#000000" /><stop offset="0.917" stop-color="#000000" /><stop offset="0.917" stop-color="#474440" /><stop offset="0.925" stop-color="#484541" /><stop offset="0.925" stop-color="#000000" /><stop offset="0.929" stop-color="#000000" /><stop offset="0.929" stop-color="#4b4844" /><stop offset="0.938" stop-color="#4d4a46" /><stop offset="0.938" stop-color="#000000" /><stop offset="0.942" stop-color="#000000" /><stop offset="0.942" stop-color="#524e4a" /><stop offset="0.950" stop-color="#534f4b" /><stop offset="0.950" stop-color="#000000" /><stop offset="0.954" stop-color="#000000" /><stop offset="0.954" stop-color="#56524e" /><stop offset="0.963" stop-color="#57534f" /><stop offset="0.963" stop-color="#000000" /><stop offset="0.967" stop-color="#000000" /><stop offset="0.967" stop-color="#3f3c39" /><stop offset="0.971" stop-color="#3f3c39" /><stop offset="0.971" stop-color="#1d1c1a" /><stop offset="0.975" stop-color="#1d1c1a" /><stop offset="0.975" stop-color="#060605" /><stop offset="0.979" stop-color="#060605" /><stop offset="0.979" stop-color="#00c6ff" /><stop offset="1.000" stop-color="#00c6ff" /></linearGradient>
+
+<linearGradient id="eqmain-p56" gradientUnits="userSpaceOnUse" x1="67.23" y1="17.57" x2="94.41" y2="24.67"><stop offset="0.000" stop-color="#423f3c" /><stop offset="1.000" stop-color="#8a837d" /></linearGradient>
+
+<linearGradient id="eqmain-p57" gradientUnits="userSpaceOnUse" x1="74.77" y1="31.37" x2="99.50" y2="41.75"><stop offset="0.000" stop-color="#9f9890" /><stop offset="1.000" stop-color="#e2d8ce" /></linearGradient>
+
+<linearGradient id="eqmain-p58" gradientUnits="userSpaceOnUse" x1="64.24" y1="15.81" x2="92.06" y2="22.65"><stop offset="0.000" stop-color="#605c57" /><stop offset="1.000" stop-color="#cec5bb" /></linearGradient>
+
+<clipPath id="controls-eq-buttons-c2"><rect x="92" y="0" width="32" height="12" /></clipPath>
+<linearGradient id="eqmain-p62" gradientUnits="userSpaceOnUse" x1="122.46" y1="32.00" x2="149.64" y2="39.10"><stop offset="0.000" stop-color="#423f3c" /><stop offset="1.000" stop-color="#8a837d" /></linearGradient>
+
+<linearGradient id="eqmain-p63" gradientUnits="userSpaceOnUse" x1="124.94" y1="52.42" x2="149.67" y2="62.80"><stop offset="0.000" stop-color="#9f9890" /><stop offset="1.000" stop-color="#e2d8ce" /></linearGradient>
+
+<linearGradient id="eqmain-p64" gradientUnits="userSpaceOnUse" x1="119.87" y1="29.49" x2="147.69" y2="36.34"><stop offset="0.000" stop-color="#605c57" /><stop offset="1.000" stop-color="#cec5bb" /></linearGradient>
+
+<clipPath id="controls-eq-buttons-c3"><rect x="126" y="0" width="32" height="12" /></clipPath>
+<linearGradient id="eqmain-p69" gradientUnits="userSpaceOnUse" x1="-23.24" y1="57.91" x2="-16.56" y2="41.28"><stop offset="0.000" stop-color="#11110f" /><stop offset="1.000" stop-color="#23221f" /></linearGradient>
+
+<linearGradient id="eqmain-p70" gradientUnits="userSpaceOnUse" x1="-12.75" y1="19.87" x2="-1.90" y2="2.96"><stop offset="0.000" stop-color="#232220" /><stop offset="1.000" stop-color="#4d4945" /></linearGradient>
+
+<linearGradient id="eqmain-p71" gradientUnits="userSpaceOnUse" x1="155.98" y1="-0.02" x2="182.99" y2="-0.02"><stop offset="0.000" stop-color="#524e4a" /><stop offset="1.000" stop-color="#78736d" /></linearGradient>
+
+<linearGradient id="eqmain-p72" gradientUnits="userSpaceOnUse" x1="-9.50" y1="114.10" x2="-8.91" y2="107.07"><stop offset="0.000" stop-color="#162b14" /><stop offset="1.000" stop-color="#493e42" /></linearGradient>
+
+<clipPath id="controls-eq-buttons-c4"><rect x="160" y="0" width="32" height="12" /></clipPath>
+<linearGradient id="eqmain-p77" gradientUnits="userSpaceOnUse" x1="-15.06" y1="37.52" x2="-8.38" y2="20.88"><stop offset="0.000" stop-color="#11110f" /><stop offset="1.000" stop-color="#23221f" /></linearGradient>
+
+<linearGradient id="eqmain-p78" gradientUnits="userSpaceOnUse" x1="4.46" y1="-6.94" x2="15.30" y2="-23.85"><stop offset="0.000" stop-color="#232220" /><stop offset="1.000" stop-color="#4d4945" /></linearGradient>
+
+<linearGradient id="eqmain-p79" gradientUnits="userSpaceOnUse" x1="214.98" y1="-0.03" x2="241.99" y2="-0.03"><stop offset="0.000" stop-color="#524e4a" /><stop offset="1.000" stop-color="#78736d" /></linearGradient>
+
+<linearGradient id="eqmain-p80" gradientUnits="userSpaceOnUse" x1="-9.09" y1="109.23" x2="-8.51" y2="102.19"><stop offset="0.000" stop-color="#162b14" /><stop offset="1.000" stop-color="#493e42" /></linearGradient>
+
+<clipPath id="controls-eq-buttons-c5"><rect x="194" y="0" width="32" height="12" /></clipPath>
+<linearGradient id="eqmain-p53" gradientUnits="userSpaceOnUse" x1="65.08" y1="37.68" x2="80.18" y2="46.42"><stop offset="0.000" stop-color="#504c49" /><stop offset="1.000" stop-color="#928c85" /></linearGradient>
+
+<linearGradient id="eqmain-p54" gradientUnits="userSpaceOnUse" x1="61.70" y1="37.15" x2="76.50" y2="46.06"><stop offset="0.000" stop-color="#a19a92" /><stop offset="1.000" stop-color="#e1d7cc" /></linearGradient>
+
+<linearGradient id="eqmain-p55" gradientUnits="userSpaceOnUse" x1="62.16" y1="36.18" x2="79.08" y2="46.03"><stop offset="0.000" stop-color="#67625d" /><stop offset="1.000" stop-color="#d9d0c5" /></linearGradient>
+
+<clipPath id="controls-eq-buttons-c6"><rect x="228" y="0" width="26" height="12" /></clipPath>
+<linearGradient id="eqmain-p59" gradientUnits="userSpaceOnUse" x1="109.27" y1="63.26" x2="124.37" y2="72.00"><stop offset="0.000" stop-color="#504c49" /><stop offset="1.000" stop-color="#928c85" /></linearGradient>
+
+<linearGradient id="eqmain-p60" gradientUnits="userSpaceOnUse" x1="105.00" y1="63.22" x2="119.81" y2="72.13"><stop offset="0.000" stop-color="#a19a92" /><stop offset="1.000" stop-color="#e1d7cc" /></linearGradient>
+
+<linearGradient id="eqmain-p61" gradientUnits="userSpaceOnUse" x1="106.23" y1="61.83" x2="123.15" y2="71.68"><stop offset="0.000" stop-color="#67625d" /><stop offset="1.000" stop-color="#d9d0c5" /></linearGradient>
+
+<clipPath id="controls-eq-buttons-c7"><rect x="0" y="14" width="26" height="12" /></clipPath>
+<linearGradient id="eqmain-p65" gradientUnits="userSpaceOnUse" x1="-25.62" y1="49.90" x2="-18.36" y2="35.75"><stop offset="0.000" stop-color="#151413" /><stop offset="1.000" stop-color="#22211e" /></linearGradient>
+
+<linearGradient id="eqmain-p66" gradientUnits="userSpaceOnUse" x1="36.73" y1="-22.86" x2="52.53" y2="-32.68"><stop offset="0.000" stop-color="#2a2825" /><stop offset="1.000" stop-color="#494642" /></linearGradient>
+
+<linearGradient id="eqmain-p67" gradientUnits="userSpaceOnUse" x1="142.94" y1="17.65" x2="160.68" y2="19.84"><stop offset="0.000" stop-color="#54504c" /><stop offset="1.000" stop-color="#746f69" /></linearGradient>
+
+<linearGradient id="eqmain-p68" gradientUnits="userSpaceOnUse" x1="171.53" y1="69.71" x2="155.47" y2="63.18"><stop offset="0.000" stop-color="#291f25" /><stop offset="1.000" stop-color="#455d3e" /></linearGradient>
+
+<clipPath id="controls-eq-buttons-c8"><rect x="28" y="14" width="26" height="12" /></clipPath>
+<linearGradient id="eqmain-p73" gradientUnits="userSpaceOnUse" x1="-13.31" y1="25.93" x2="-6.05" y2="11.78"><stop offset="0.000" stop-color="#151413" /><stop offset="1.000" stop-color="#22211e" /></linearGradient>
+
+<linearGradient id="eqmain-p74" gradientUnits="userSpaceOnUse" x1="79.26" y1="-49.32" x2="95.06" y2="-59.15"><stop offset="0.000" stop-color="#2a2825" /><stop offset="1.000" stop-color="#494642" /></linearGradient>
+
+<linearGradient id="eqmain-p75" gradientUnits="userSpaceOnUse" x1="201.05" y1="24.82" x2="218.79" y2="27.01"><stop offset="0.000" stop-color="#54504c" /><stop offset="1.000" stop-color="#746f69" /></linearGradient>
+
+<linearGradient id="eqmain-p76" gradientUnits="userSpaceOnUse" x1="222.16" y1="90.28" x2="206.11" y2="83.76"><stop offset="0.000" stop-color="#291f25" /><stop offset="1.000" stop-color="#455d3e" /></linearGradient>
+
+<clipPath id="controls-eq-buttons-c9"><rect x="56" y="14" width="26" height="12" /></clipPath>
+</defs>
+<!-- equalizer normal button eq-presets normal -->
+<g clip-path="url(#controls-eq-buttons-c0)"><g transform="translate(-224 -164)"><rect x="0" y="149" width="275" height="15" fill="url(#eqmain-p92)" />
+<rect x="224" y="164" width="44" height="25" fill="url(#eqmain-p105)" />
+<rect x="226" y="165" width="41" height="11" fill="#000000" />
+<rect x="226" y="165" width="40" height="10" fill="#000000" />
+<rect x="227" y="166" width="39" height="9" fill="url(#eqmain-p106)" />
+<rect x="227" y="166" width="38" height="8" fill="url(#eqmain-p107)" />
+<rect x="228" y="167" width="37" height="7" fill="url(#eqmain-p108)" />
+<path class="tone-55" d="M231.03 171.23V173H230V168H231.95Q232.84 168 233.34 168.47Q233.83 168.93 233.83 169.65Q233.83 170.38 233.34 170.81Q232.84 171.23 231.95 171.23ZM231.03 168.83V170.4H231.95Q232.4 170.4 232.59 170.19Q232.79 169.98 232.79 169.66Q232.79 169.33 232.59 169.08Q232.4 168.83 231.95 168.83ZM237.95 173 237.02 171.17H236.2V173H235.17V168H237.03Q237.89 168 238.38 168.39Q238.87 168.77 238.87 169.51Q238.87 170.05 238.63 170.39Q238.39 170.72 237.98 170.91L239.06 172.95V173ZM236.2 168.83V170.34H237.03Q237.43 170.34 237.64 170.13Q237.84 169.93 237.84 169.59Q237.84 169.24 237.64 169.04Q237.44 168.83 237.03 168.83ZM240.28 173V168H243.62V168.83H241.31V170.03H243.29V170.83H241.31V172.17H243.64V173ZM247.46 171.69Q247.46 171.44 247.29 171.27Q247.11 171.1 246.45 170.89Q245.79 170.68 245.31 170.34Q244.81 169.98 244.81 169.33Q244.81 168.7 245.33 168.32Q245.84 167.93 246.65 167.93Q247.49 167.93 247.99 168.37Q248.49 168.8 248.49 169.47H247.46Q247.46 169.16 247.26 168.95Q247.05 168.75 246.64 168.75Q246.23 168.75 246.03 168.92Q245.84 169.09 245.84 169.33Q245.84 169.58 246.09 169.74Q246.35 169.91 246.83 170.06Q247.65 170.31 248.07 170.69Q248.49 171.06 248.49 171.68Q248.49 172.34 248 172.7Q247.5 173.07 246.68 173.07Q246.18 173.07 245.72 172.89Q245.25 172.72 244.95 172.35Q244.66 171.99 244.66 171.42H245.69Q245.69 171.88 245.96 172.07Q246.24 172.25 246.68 172.25Q247.08 172.25 247.27 172.09Q247.46 171.93 247.46 171.69ZM249.81 173V168H253.16V168.83H250.85V170.03H252.82V170.83H250.85V172.17H253.17V173ZM254.09 168.83V168H258.16V168.83H256.63V173H255.6V168.83ZM261.97 171.69Q261.97 171.44 261.79 171.27Q261.62 171.1 260.96 170.89Q260.3 170.68 259.82 170.34Q259.32 169.98 259.32 169.33Q259.32 168.7 259.83 168.32Q260.35 167.93 261.16 167.93Q261.99 167.93 262.5 168.37Q263 168.8 263 169.47H261.97Q261.97 169.16 261.76 168.95Q261.56 168.75 261.15 168.75Q260.74 168.75 260.54 168.92Q260.35 169.09 260.35 169.33Q260.35 169.58 260.6 169.74Q260.85 169.91 261.34 170.06Q262.16 170.31 262.58 170.69Q263 171.06 263 171.68Q263 172.34 262.51 172.7Q262.01 173.07 261.19 173.07Q260.69 173.07 260.23 172.89Q259.76 172.72 259.46 172.35Q259.16 171.99 259.16 171.42H260.2Q260.2 171.88 260.47 172.07Q260.74 172.25 261.19 172.25Q261.59 172.25 261.78 172.09Q261.97 171.93 261.97 171.69Z" fill="#0e0e0e" />
+<rect x="226" y="177" width="41" height="11" fill="#050504" />
+<rect x="226" y="177" width="40" height="10" fill="#000000" />
+</g></g>
+<!-- equalizer normal button eq-presets pressed -->
+<g clip-path="url(#controls-eq-buttons-c1)"><g transform="translate(-178 -176)"><rect x="224" y="164" width="44" height="25" fill="url(#eqmain-p105)" />
+<rect x="226" y="165" width="41" height="11" fill="#000000" />
+<rect x="226" y="165" width="40" height="10" fill="#000000" />
+<rect x="227" y="166" width="39" height="9" fill="url(#eqmain-p106)" />
+<rect x="226" y="177" width="41" height="11" fill="#050504" />
+<rect x="226" y="177" width="40" height="10" fill="#000000" />
+<rect x="227" y="178" width="39" height="9" fill="url(#eqmain-p109)" />
+<rect x="227" y="178" width="38" height="8" fill="#000000" />
+<rect x="228" y="179" width="37" height="7" fill="url(#eqmain-p110)" />
+<rect x="228" y="179" width="36" height="6" fill="url(#eqmain-p111)" />
+<rect x="229" y="180" width="35" height="5" fill="url(#eqmain-p112)" />
+<path class="tone-63" d="M231.03 183.23V185H230V180H231.95Q232.84 180 233.34 180.47Q233.83 180.93 233.83 181.65Q233.83 182.38 233.34 182.81Q232.84 183.23 231.95 183.23ZM231.03 180.83V182.4H231.95Q232.4 182.4 232.59 182.19Q232.79 181.98 232.79 181.66Q232.79 181.33 232.59 181.08Q232.4 180.83 231.95 180.83ZM237.95 185 237.02 183.17H236.2V185H235.17V180H237.03Q237.89 180 238.38 180.39Q238.87 180.77 238.87 181.51Q238.87 182.05 238.63 182.39Q238.39 182.72 237.98 182.91L239.06 184.95V185ZM236.2 180.83V182.34H237.03Q237.43 182.34 237.64 182.13Q237.84 181.93 237.84 181.59Q237.84 181.24 237.64 181.04Q237.44 180.83 237.03 180.83ZM240.28 185V180H243.62V180.83H241.31V182.03H243.29V182.83H241.31V184.17H243.64V185ZM247.46 183.69Q247.46 183.44 247.29 183.27Q247.11 183.1 246.45 182.89Q245.79 182.68 245.31 182.34Q244.81 181.98 244.81 181.33Q244.81 180.7 245.33 180.32Q245.84 179.93 246.65 179.93Q247.49 179.93 247.99 180.37Q248.49 180.8 248.49 181.47H247.46Q247.46 181.16 247.26 180.95Q247.05 180.75 246.64 180.75Q246.23 180.75 246.03 180.92Q245.84 181.09 245.84 181.33Q245.84 181.58 246.09 181.74Q246.35 181.91 246.83 182.06Q247.65 182.31 248.07 182.69Q248.49 183.06 248.49 183.68Q248.49 184.34 248 184.7Q247.5 185.07 246.68 185.07Q246.18 185.07 245.72 184.89Q245.25 184.72 244.95 184.35Q244.66 183.99 244.66 183.42H245.69Q245.69 183.88 245.96 184.07Q246.24 184.25 246.68 184.25Q247.08 184.25 247.27 184.09Q247.46 183.93 247.46 183.69ZM249.81 185V180H253.16V180.83H250.85V182.03H252.82V182.83H250.85V184.17H253.17V185ZM254.09 180.83V180H258.16V180.83H256.63V185H255.6V180.83ZM261.97 183.69Q261.97 183.44 261.79 183.27Q261.62 183.1 260.96 182.89Q260.3 182.68 259.82 182.34Q259.32 181.98 259.32 181.33Q259.32 180.7 259.83 180.32Q260.35 179.93 261.16 179.93Q261.99 179.93 262.5 180.37Q263 180.8 263 181.47H261.97Q261.97 181.16 261.76 180.95Q261.56 180.75 261.15 180.75Q260.74 180.75 260.54 180.92Q260.35 181.09 260.35 181.33Q260.35 181.58 260.6 181.74Q260.85 181.91 261.34 182.06Q262.16 182.31 262.58 182.69Q263 183.06 263 183.68Q263 184.34 262.51 184.7Q262.01 185.07 261.19 185.07Q260.69 185.07 260.23 184.89Q259.76 184.72 259.46 184.35Q259.16 183.99 259.16 183.42H260.2Q260.2 183.88 260.47 184.07Q260.74 184.25 261.19 184.25Q261.59 184.25 261.78 184.09Q261.97 183.93 261.97 183.69Z" fill="#101010" />
+</g></g>
+<!-- equalizer normal toggle eq-autoload toggle-eq-autoload normal -->
+<g clip-path="url(#controls-eq-buttons-c2)"><g transform="translate(56 -119)"><rect x="10" y="120" width="240" height="11" fill="url(#eqmain-p52)" />
+<rect x="36" y="120" width="32" height="11" fill="#000000" />
+<rect x="36" y="120" width="31" height="10" fill="#000000" />
+<rect x="37" y="121" width="30" height="9" fill="url(#eqmain-p56)" />
+<rect x="37" y="121" width="29" height="8" fill="url(#eqmain-p57)" />
+<rect x="38" y="122" width="28" height="7" fill="url(#eqmain-p58)" />
+<rect x="39" y="123" width="5" height="4" fill="#aea69e" />
+<rect x="39" y="123" width="4" height="3" fill="#45423e" />
+<rect x="40" y="124" width="3" height="2" fill="#008600" />
+<path class="tone-55" d="M47 128 48.86 123H49.82L51.69 128H50.59L50.25 126.97H48.44L48.09 128ZM48.71 126.14H49.97L49.34 124.26ZM54.49 123H55.53V126.3Q55.53 127.17 54.98 127.62Q54.44 128.07 53.61 128.07Q52.77 128.07 52.23 127.62Q51.69 127.17 51.69 126.3V123H52.73V126.3Q52.73 126.79 52.96 127.01Q53.2 127.24 53.61 127.24Q54.47 127.24 54.49 126.34ZM55.65 123.83V123H59.72V123.83H58.19V128H57.16V123.83ZM64 125.61Q64 126.76 63.41 127.41Q62.82 128.07 61.87 128.07Q60.93 128.07 60.34 127.41Q59.74 126.76 59.74 125.61V125.39Q59.74 124.25 60.33 123.59Q60.93 122.93 61.87 122.93Q62.81 122.93 63.4 123.59Q64 124.25 64 125.39ZM62.96 125.38Q62.96 124.6 62.67 124.19Q62.39 123.78 61.87 123.78Q61.35 123.78 61.07 124.19Q60.79 124.59 60.78 125.37V125.61Q60.78 126.39 61.07 126.81Q61.35 127.22 61.87 127.22Q62.39 127.22 62.67 126.81Q62.95 126.4 62.96 125.63Z" fill="#0e0e0e" />
+<rect x="69" y="120" width="23" height="11" fill="#000000" />
+<rect x="69" y="120" width="22" height="10" fill="#000000" />
+</g></g>
+<!-- equalizer normal toggle eq-autoload toggle-eq-autoload on -->
+<g clip-path="url(#controls-eq-buttons-c3)"><g transform="translate(31 -119)"><rect x="10" y="120" width="240" height="11" fill="url(#eqmain-p52)" />
+<rect x="95" y="120" width="32" height="11" fill="#000000" />
+<rect x="95" y="120" width="31" height="10" fill="#000000" />
+<rect x="96" y="121" width="30" height="9" fill="url(#eqmain-p62)" />
+<rect x="96" y="121" width="29" height="8" fill="url(#eqmain-p63)" />
+<rect x="97" y="122" width="28" height="7" fill="url(#eqmain-p64)" />
+<rect x="98" y="123" width="5" height="4" fill="#aea69e" />
+<rect x="98" y="123" width="4" height="3" fill="#45423e" />
+<rect x="99" y="124" width="3" height="2" fill="#00ff00" />
+<path class="tone-55" d="M106 128 107.86 123H108.82L110.69 128H109.59L109.25 126.97H107.44L107.09 128ZM107.71 126.14H108.97L108.34 124.26ZM113.49 123H114.53V126.3Q114.53 127.17 113.98 127.62Q113.44 128.07 112.61 128.07Q111.77 128.07 111.23 127.62Q110.69 127.17 110.69 126.3V123H111.73V126.3Q111.73 126.79 111.96 127.01Q112.2 127.24 112.61 127.24Q113.47 127.24 113.49 126.34ZM114.65 123.83V123H118.72V123.83H117.19V128H116.16V123.83ZM123 125.61Q123 126.76 122.41 127.41Q121.82 128.07 120.87 128.07Q119.93 128.07 119.34 127.41Q118.74 126.76 118.74 125.61V125.39Q118.74 124.25 119.33 123.59Q119.93 122.93 120.87 122.93Q121.81 122.93 122.4 123.59Q123 124.25 123 125.39ZM121.96 125.38Q121.96 124.6 121.67 124.19Q121.39 123.78 120.87 123.78Q120.35 123.78 120.07 124.19Q119.79 124.59 119.78 125.37V125.61Q119.78 126.39 120.07 126.81Q120.35 127.22 120.87 127.22Q121.39 127.22 121.67 126.81Q121.95 126.4 121.96 125.63Z" fill="#0e0e0e" />
+<rect class="tone-16" x="128" y="120" width="23" height="11" fill="#040404" />
+<rect x="128" y="120" width="22" height="10" fill="#000000" />
+</g></g>
+<!-- equalizer normal toggle eq-autoload toggle-eq-autoload pressed -->
+<g clip-path="url(#controls-eq-buttons-c4)"><g transform="translate(6 -119)"><rect x="10" y="120" width="240" height="11" fill="url(#eqmain-p52)" />
+<rect x="154" y="120" width="32" height="11" fill="#040403" />
+<rect x="154" y="120" width="31" height="10" fill="#000000" />
+<rect x="155" y="121" width="30" height="9" fill="url(#eqmain-p69)" />
+<rect x="155" y="121" width="29" height="8" fill="#000000" />
+<rect x="156" y="122" width="28" height="7" fill="url(#eqmain-p70)" />
+<rect x="156" y="122" width="27" height="6" fill="url(#eqmain-p71)" />
+<rect x="157" y="123" width="26" height="5" fill="url(#eqmain-p72)" />
+<rect x="157" y="123" width="5" height="4" fill="#262422" />
+<rect x="157" y="123" width="4" height="3" fill="#33312e" />
+<rect x="158" y="124" width="3" height="2" fill="#184315" />
+<path class="tone-63" d="M165 128 166.86 123H167.82L169.69 128H168.59L168.25 126.97H166.44L166.09 128ZM166.71 126.14H167.97L167.34 124.26ZM172.49 123H173.53V126.3Q173.53 127.17 172.98 127.62Q172.44 128.07 171.61 128.07Q170.77 128.07 170.23 127.62Q169.69 127.17 169.69 126.3V123H170.73V126.3Q170.73 126.79 170.96 127.01Q171.2 127.24 171.61 127.24Q172.47 127.24 172.49 126.34ZM173.65 123.83V123H177.72V123.83H176.19V128H175.16V123.83ZM182 125.61Q182 126.76 181.41 127.41Q180.82 128.07 179.87 128.07Q178.93 128.07 178.34 127.41Q177.74 126.76 177.74 125.61V125.39Q177.74 124.25 178.33 123.59Q178.93 122.93 179.87 122.93Q180.81 122.93 181.4 123.59Q182 124.25 182 125.39ZM180.96 125.38Q180.96 124.6 180.67 124.19Q180.39 123.78 179.87 123.78Q179.35 123.78 179.07 124.19Q178.79 124.59 178.78 125.37V125.61Q178.78 126.39 179.07 126.81Q179.35 127.22 179.87 127.22Q180.39 127.22 180.67 126.81Q180.95 126.4 180.96 125.63Z" fill="#101010" />
+<rect class="tone-16" x="187" y="120" width="23" height="11" fill="#040404" />
+<rect x="187" y="120" width="22" height="10" fill="#000000" />
+</g></g>
+<!-- equalizer normal toggle eq-autoload toggle-eq-autoload on_pressed -->
+<g clip-path="url(#controls-eq-buttons-c5)"><g transform="translate(-19 -119)"><rect x="10" y="120" width="240" height="11" fill="url(#eqmain-p52)" />
+<rect x="213" y="120" width="32" height="11" fill="#040403" />
+<rect x="213" y="120" width="31" height="10" fill="#000000" />
+<rect x="214" y="121" width="30" height="9" fill="url(#eqmain-p77)" />
+<rect x="214" y="121" width="29" height="8" fill="#000000" />
+<rect x="215" y="122" width="28" height="7" fill="url(#eqmain-p78)" />
+<rect x="215" y="122" width="27" height="6" fill="url(#eqmain-p79)" />
+<rect x="216" y="123" width="26" height="5" fill="url(#eqmain-p80)" />
+<rect x="216" y="123" width="5" height="4" fill="#262422" />
+<rect x="216" y="123" width="4" height="3" fill="#33312e" />
+<rect x="217" y="124" width="3" height="2" fill="#184315" />
+<path class="tone-63" d="M224 128 225.86 123H226.82L228.69 128H227.59L227.25 126.97H225.44L225.09 128ZM225.71 126.14H226.97L226.34 124.26ZM231.49 123H232.53V126.3Q232.53 127.17 231.98 127.62Q231.44 128.07 230.61 128.07Q229.77 128.07 229.23 127.62Q228.69 127.17 228.69 126.3V123H229.73V126.3Q229.73 126.79 229.96 127.01Q230.2 127.24 230.61 127.24Q231.47 127.24 231.49 126.34ZM232.65 123.83V123H236.72V123.83H235.19V128H234.16V123.83ZM241 125.61Q241 126.76 240.41 127.41Q239.82 128.07 238.87 128.07Q237.93 128.07 237.34 127.41Q236.74 126.76 236.74 125.61V125.39Q236.74 124.25 237.33 123.59Q237.93 122.93 238.87 122.93Q239.81 122.93 240.4 123.59Q241 124.25 241 125.39ZM239.96 125.38Q239.96 124.6 239.67 124.19Q239.39 123.78 238.87 123.78Q238.35 123.78 238.07 124.19Q237.79 124.59 237.78 125.37V125.61Q237.78 126.39 238.07 126.81Q238.35 127.22 238.87 127.22Q239.39 127.22 239.67 126.81Q239.95 126.4 239.96 125.63Z" fill="#101010" />
+</g></g>
+<!-- equalizer normal toggle eq-on toggle-eq normal -->
+<g clip-path="url(#controls-eq-buttons-c6)"><g transform="translate(218 -119)"><rect x="10" y="120" width="240" height="11" fill="url(#eqmain-p52)" />
+<rect x="10" y="120" width="23" height="11" fill="#000000" />
+<rect x="10" y="120" width="22" height="10" fill="#000000" />
+<rect x="11" y="121" width="21" height="9" fill="url(#eqmain-p53)" />
+<rect x="11" y="121" width="20" height="8" fill="url(#eqmain-p54)" />
+<rect x="12" y="122" width="19" height="7" fill="url(#eqmain-p55)" />
+<rect x="13" y="123" width="5" height="4" fill="#bab2a9" />
+<rect x="13" y="123" width="4" height="3" fill="#4b4844" />
+<rect x="14" y="124" width="3" height="2" fill="#008600" />
+<path class="tone-55" d="M24.26 125.61Q24.26 126.76 23.67 127.41Q23.08 128.07 22.14 128.07Q21.2 128.07 20.6 127.41Q20 126.76 20 125.61V125.39Q20 124.25 20.59 123.59Q21.19 122.93 22.13 122.93Q23.07 122.93 23.67 123.59Q24.26 124.25 24.26 125.39ZM23.22 125.38Q23.22 124.6 22.93 124.19Q22.65 123.78 22.13 123.78Q21.61 123.78 21.33 124.19Q21.05 124.59 21.04 125.37V125.61Q21.04 126.39 21.33 126.81Q21.61 127.22 22.14 127.22Q22.65 127.22 22.93 126.81Q23.21 126.4 23.22 125.63ZM28.5 123V128H27.47L25.46 124.71V128H24.43V123H25.46L27.47 126.3V123Z" fill="#0e0e0e" />
+<rect x="36" y="120" width="32" height="11" fill="#000000" />
+<rect x="36" y="120" width="31" height="10" fill="#000000" />
+<rect x="37" y="121" width="30" height="9" fill="url(#eqmain-p56)" />
+<rect x="37" y="121" width="29" height="8" fill="url(#eqmain-p57)" />
+<rect x="0" y="116" width="9" height="18" fill="#000000" />
+</g></g>
+<!-- equalizer normal toggle eq-on toggle-eq on -->
+<g clip-path="url(#controls-eq-buttons-c7)"><g transform="translate(-69 -105)"><rect x="10" y="120" width="240" height="11" fill="url(#eqmain-p52)" />
+<rect x="36" y="120" width="32" height="11" fill="#000000" />
+<rect x="69" y="120" width="23" height="11" fill="#000000" />
+<rect x="69" y="120" width="22" height="10" fill="#000000" />
+<rect x="70" y="121" width="21" height="9" fill="url(#eqmain-p59)" />
+<rect x="70" y="121" width="20" height="8" fill="url(#eqmain-p60)" />
+<rect x="71" y="122" width="19" height="7" fill="url(#eqmain-p61)" />
+<rect x="72" y="123" width="5" height="4" fill="#bab2a9" />
+<rect x="72" y="123" width="4" height="3" fill="#4b4844" />
+<rect x="73" y="124" width="3" height="2" fill="#00ff00" />
+<path class="tone-55" d="M83.26 125.61Q83.26 126.76 82.67 127.41Q82.08 128.07 81.14 128.07Q80.2 128.07 79.6 127.41Q79 126.76 79 125.61V125.39Q79 124.25 79.59 123.59Q80.19 122.93 81.13 122.93Q82.07 122.93 82.67 123.59Q83.26 124.25 83.26 125.39ZM82.22 125.38Q82.22 124.6 81.93 124.19Q81.65 123.78 81.13 123.78Q80.61 123.78 80.33 124.19Q80.05 124.59 80.04 125.37V125.61Q80.04 126.39 80.33 126.81Q80.61 127.22 81.14 127.22Q81.65 127.22 81.93 126.81Q82.21 126.4 82.22 125.63ZM87.5 123V128H86.47L84.46 124.71V128H83.43V123H84.46L86.47 126.3V123Z" fill="#0e0e0e" />
+<rect x="95" y="120" width="32" height="11" fill="#000000" />
+<rect x="95" y="120" width="31" height="10" fill="#000000" />
+<rect x="96" y="121" width="30" height="9" fill="url(#eqmain-p62)" />
+<rect x="96" y="121" width="29" height="8" fill="url(#eqmain-p63)" />
+</g></g>
+<!-- equalizer normal toggle eq-on toggle-eq pressed -->
+<g clip-path="url(#controls-eq-buttons-c8)"><g transform="translate(-100 -105)"><rect x="10" y="120" width="240" height="11" fill="url(#eqmain-p52)" />
+<rect x="95" y="120" width="32" height="11" fill="#000000" />
+<rect class="tone-16" x="128" y="120" width="23" height="11" fill="#040404" />
+<rect x="128" y="120" width="22" height="10" fill="#000000" />
+<rect x="129" y="121" width="21" height="9" fill="url(#eqmain-p65)" />
+<rect x="129" y="121" width="20" height="8" fill="#000000" />
+<rect x="130" y="122" width="19" height="7" fill="url(#eqmain-p66)" />
+<rect x="130" y="122" width="18" height="6" fill="url(#eqmain-p67)" />
+<rect x="131" y="123" width="17" height="5" fill="url(#eqmain-p68)" />
+<rect x="131" y="123" width="5" height="4" fill="#292725" />
+<rect x="131" y="123" width="4" height="3" fill="#363431" />
+<rect x="132" y="124" width="3" height="2" fill="#1a4517" />
+<path class="tone-63" d="M142.26 125.61Q142.26 126.76 141.67 127.41Q141.08 128.07 140.14 128.07Q139.2 128.07 138.6 127.41Q138 126.76 138 125.61V125.39Q138 124.25 138.59 123.59Q139.19 122.93 140.13 122.93Q141.07 122.93 141.67 123.59Q142.26 124.25 142.26 125.39ZM141.22 125.38Q141.22 124.6 140.93 124.19Q140.65 123.78 140.13 123.78Q139.61 123.78 139.33 124.19Q139.05 124.59 139.04 125.37V125.61Q139.04 126.39 139.33 126.81Q139.61 127.22 140.14 127.22Q140.65 127.22 140.93 126.81Q141.21 126.4 141.22 125.63ZM146.5 123V128H145.47L143.46 124.71V128H142.43V123H143.46L145.47 126.3V123Z" fill="#101010" />
+<rect x="154" y="120" width="32" height="11" fill="#040403" />
+<rect x="154" y="120" width="31" height="10" fill="#000000" />
+<rect x="155" y="121" width="30" height="9" fill="url(#eqmain-p69)" />
+<rect x="155" y="121" width="29" height="8" fill="#000000" />
+</g></g>
+<!-- equalizer normal toggle eq-on toggle-eq on_pressed -->
+<g clip-path="url(#controls-eq-buttons-c9)"><g transform="translate(-131 -105)"><rect x="10" y="120" width="240" height="11" fill="url(#eqmain-p52)" />
+<rect x="154" y="120" width="32" height="11" fill="#040403" />
+<rect class="tone-16" x="187" y="120" width="23" height="11" fill="#040404" />
+<rect x="187" y="120" width="22" height="10" fill="#000000" />
+<rect x="188" y="121" width="21" height="9" fill="url(#eqmain-p73)" />
+<rect x="188" y="121" width="20" height="8" fill="#000000" />
+<rect x="189" y="122" width="19" height="7" fill="url(#eqmain-p74)" />
+<rect x="189" y="122" width="18" height="6" fill="url(#eqmain-p75)" />
+<rect x="190" y="123" width="17" height="5" fill="url(#eqmain-p76)" />
+<rect x="190" y="123" width="5" height="4" fill="#292725" />
+<rect x="190" y="123" width="4" height="3" fill="#363431" />
+<rect x="191" y="124" width="3" height="2" fill="#1a4517" />
+<path class="tone-63" d="M201.26 125.61Q201.26 126.76 200.67 127.41Q200.08 128.07 199.14 128.07Q198.2 128.07 197.6 127.41Q197 126.76 197 125.61V125.39Q197 124.25 197.59 123.59Q198.19 122.93 199.13 122.93Q200.07 122.93 200.67 123.59Q201.26 124.25 201.26 125.39ZM200.22 125.38Q200.22 124.6 199.93 124.19Q199.65 123.78 199.13 123.78Q198.61 123.78 198.33 124.19Q198.05 124.59 198.04 125.37V125.61Q198.04 126.39 198.33 126.81Q198.61 127.22 199.14 127.22Q199.65 127.22 199.93 126.81Q200.21 126.4 200.22 125.63ZM205.5 123V128H204.47L202.46 124.71V128H201.43V123H202.46L204.47 126.3V123Z" fill="#101010" />
+<rect x="213" y="120" width="32" height="11" fill="#040403" />
+<rect x="213" y="120" width="31" height="10" fill="#000000" />
+<rect x="214" y="121" width="30" height="9" fill="url(#eqmain-p77)" />
+<rect x="214" y="121" width="29" height="8" fill="#000000" />
+</g></g>
+</svg>

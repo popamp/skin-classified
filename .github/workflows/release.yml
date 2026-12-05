@@ -15,5 +15,5 @@ jobs:
   release:
     uses: popamp/apt/.github/workflows/addon-release.yml@main
     with:
-      min-popamp: "1.2.0"   # the bar, the colour sets and the library's commands
+      min-popamp: "1.4.0"   # windows by id, the shared title bar, controls drawn once
     secrets: inherit

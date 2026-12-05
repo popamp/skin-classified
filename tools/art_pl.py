@@ -1,6 +1,6 @@
 """The playlist editor sheet: whole pieces, each tile one gradient, with its bevel lines and details on top."""
 from art_main import backing
-from art_parts import BLACK, MINI_TRANSPORT, boxed, face, label, lamp_button, small_button
+from art_parts import BLACK, MINI_TRANSPORT, boxed, face, glyph, label, lamp_button, small_button
 from art_title import TITLE_COLOR, gold_rule, title
 
 STRIPS = ((0, True), (21, False))  # title strips, focused and not
@@ -107,10 +107,13 @@ def bottom_left(s):
 
 
 def mini_transport(s, x, y):
+    """Six little buttons with one face: fitted on Play, as each fitted on its own comes out a different shade."""
     s.rect(x, y, 57, 9, BLACK)
-    for i, name in enumerate(MINI_TRANSPORT):
-        small_button(s, x + 1 + 9 * i, y + 1, 8, 7, name)
-    small_button(s, x + 46, y + 1, 8, 7, "eject")
+    fx = x + 10
+    paint = s.lin(fx, y + 1, 8, 7)
+    for bx, name in [*((x + 1 + 9 * i, n) for i, n in enumerate(MINI_TRANSPORT)), (x + 47, "eject")]:
+        s.rect(fx, y + 1, 8, 7, paint, f' transform="translate({bx - fx} 0)"')
+        glyph(s, name, bx, y + 1)
 
 
 def seek_arrows(s):

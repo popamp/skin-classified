@@ -1,17 +1,25 @@
-"""Builds the Classified skin: SVG sheets, skin.toml and a .psz archive.
+"""Builds the Classified skin: its pictures, skin.toml and a .psz archive.
 
     python3 -I -B tools/gen_classified_skin.py OUT_DIR [--ref SKIN.wsz] [--psz FILE]
 
 The main window also has a bar view, a strip across the screen put together
-from the same sheets, and there is a media library window in the playlist's
-frame. The metal can take another colour from the main menu (colour sets).
+from the same pictures, there is a media library window in the playlist's
+frame and a frame for plug-in windows. The metal can take another colour
+from the main menu (colour sets).
+
+The windows are drawn on sheets in the classic layout, which are not written
+into the skin: tools/classic14.py lays the windows out from areas of them and
+tools/cut.py cuts those areas into the skin's own files (main.svg,
+equalizer.svg, playlist.svg, title/, and each control once under controls/).
 
 Without --ref the colours fitted earlier (tools/fits.json) are used, so the
 reference skin is not needed for a build.
 """
 import argparse
 import os
+import shutil
 import sys
+import tempfile
 import zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -24,6 +32,7 @@ import art_pl  # noqa: E402
 import art_sliders  # noqa: E402
 import art_title  # noqa: E402
 import windows  # noqa: E402
+from cut import Cutter, classic_home  # noqa: E402
 from svgkit import Fits, Sheet  # noqa: E402
 from tones import Tones  # noqa: E402
 
@@ -49,6 +58,10 @@ SHEETS = {
 }
 # The display's lettering and lamps, which the colour sets leave as they are
 DISPLAY_SHEETS = {"text", "numbers", "nums_ex", "monoster", "playpaus"}
+# The lettering of the small texts and the play time, which stays a sheet in the skin
+LETTERING = ("text", "numbers", "nums_ex")
+# The letters of plug-in windows' names: the system's sans-serif font, as white as the windows' names
+TITLE = {"size": 8, "color": "#ffffff"}
 
 META = """\
 # Classified: grey metal and cream buttons, after a classic 2004 skin.
@@ -58,7 +71,7 @@ META = """\
 name = "Popamp Classified"
 author = "Steve Gedikian, John Slegers, PeterPan, Wildrose-Wally (vector port by Popamp)"
 format_version = 1
-min_popamp = "1.0.0"
+min_popamp = "1.4.0"
 """
 
 
@@ -75,45 +88,81 @@ VIS = [
 
 def skin_toml(tones):
     playlist = [f'{k} = "{tones.named(c)}"' for k, c in PLAYLIST.items()]  # before the sets, which list what it names
-    lines = [META, *tones.sets(), "[sheets]"]
-    lines += [f'{name} = "sheets/{name}.svg"' for name in SHEETS]
+    lines = [META, *tones.sets(), "# The lettering of the small texts and the play time.", "[sheets]"]
+    lines += [f'{name} = "{name}.svg"' for name in LETTERING]
+    lines += ["", "# The letters of plug-in windows' names.", "[title]", *(f"{k} = {windows.toml(v)}" for k, v in TITLE.items())]
     lines += ["", "[playlist]", *playlist]
     lines += ["", "[vis]", "colors = ["]
     lines += ["    " + ", ".join(f'"{c}"' for c in VIS[i : i + 8]) + "," for i in range(0, 24, 8)]
-    lines += ["]", *windows.bar_window(), *windows.library_window(art_ml.TITLE_AT[2])]
+    lines += ["]", *windows.windows()]
     return "\n".join(lines) + "\n"
+
+
+def home(sheet, area):
+    """The file a piece goes to: the library's name with the windows' names, its Maximize with the title buttons."""
+    if sheet.startswith("name-"):
+        return "title/names.svg"
+    if sheet == "maximize":
+        return "title/buttons.svg"
+    return classic_home(sheet, area)
+
+
+# What an earlier build wrote, sheets among them; build writes it again
+OLD = ("sheets", "title", "controls", "bar", "ml", "main.svg", "equalizer.svg", "playlist.svg", *(f"{n}.svg" for n in LETTERING))
 
 
 def build(out, ref):
     fits, tones = Fits(os.path.join(TOOLS, "fits.json"), ref), Tones()
-    for name, (w, h, draw) in SHEETS.items():
-        s = Sheet(fits, name, w, h, None if name in DISPLAY_SHEETS else tones)
-        draw(s)
-        s.save(os.path.join(out, "sheets", f"{name}.svg"))
-    for name, (w, h, draw) in art_bar.PICTURES.items():
-        s = Sheet(fits, "main", w, h, tones)
-        draw(s)
-        s.save(os.path.join(out, "bar", f"{name}.svg"))
-    for name, (w, h, draw) in art_ml.STRIP_PICTURES.items():
-        s = Sheet(fits, "main", w, h, tones)
-        draw(s)
-        s.save(os.path.join(out, "ml", f"{name}.svg"))
-    for name, ((x, y, w, h), draw) in art_ml.PICTURES.items():
-        s = Sheet(fits, "pledit", w, h, tones, origin=(x, y))
-        draw(s)
-        s.save(os.path.join(out, "ml", f"{name}.svg"))
-    # after everything that draws, so every grey in use is in the sets
+    for old in OLD:
+        path = os.path.join(out, old)
+        shutil.rmtree(path) if os.path.isdir(path) else os.path.exists(path) and os.remove(path)
+    with tempfile.TemporaryDirectory() as tmp:
+        sheets = {}
+        for name, (w, h, draw) in SHEETS.items():
+            s = Sheet(fits, name, w, h, None if name in DISPLAY_SHEETS else tones)
+            draw(s)
+            if name in LETTERING:
+                s.save(os.path.join(out, f"{name}.svg"))
+            else:
+                s.save(os.path.join(tmp, f"{name}.svg"))
+                sheets[f"sheets/{name}.svg"] = (name, os.path.join(tmp, f"{name}.svg"))
+        for name, (w, h, draw) in art_bar.PICTURES.items():
+            s = Sheet(fits, "main", w, h, tones)
+            draw(s)
+            s.save(os.path.join(out, "bar", f"{name}.svg"))
+        for name, (w, h, draw) in art_ml.STRIP_PICTURES.items():
+            s = Sheet(fits, "main", w, h, tones)
+            draw(s)
+            s.save(os.path.join(out, "ml", f"{name}.svg"))
+        for name, ((x, y, w, h), draw) in art_ml.PICTURES.items():
+            s = Sheet(fits, "pledit", w, h, tones, origin=(x, y))
+            draw(s)
+            s.save(os.path.join(out, "ml", f"{name}.svg"))
+        for window, (draw, _, _) in windows.NAME_PLATES.items():
+            s = Sheet(fits, "titlebar", 344, 29, tones)
+            draw(s)
+            s.save(os.path.join(tmp, f"name-{window}.svg"))
+            sheets[f"sheets/name-{window}.svg"] = (f"name-{window}", os.path.join(tmp, f"name-{window}.svg"))
+        s = Sheet(fits, "titlebar", *art_title.MAXIMIZE_SIZE, tones)
+        art_title.maximize(s)
+        s.save(os.path.join(tmp, "maximize.svg"))
+        sheets["title/maximize.svg"] = ("maximize", os.path.join(tmp, "maximize.svg"))
+        # after everything that draws, so every grey in use is in the sets
+        text = Cutter(sheets, home).cut(skin_toml(tones), out)
     with open(os.path.join(out, "skin.toml"), "w") as f:
-        f.write(skin_toml(tones))
+        f.write(text)
     fits.save()
 
 
 def pack(out, psz):
     with zipfile.ZipFile(psz, "w", zipfile.ZIP_DEFLATED) as z:
         z.write(os.path.join(out, "skin.toml"), "skin.toml")
-        for folder in ("sheets", "bar", "ml"):
-            for name in sorted(os.listdir(os.path.join(out, folder))):
-                z.write(os.path.join(out, folder, name), f"{folder}/{name}")
+        for d, dirs, files in sorted(os.walk(out)):
+            dirs[:] = sorted(x for x in dirs if not x.startswith(".") and not (d == out and x == "tools"))
+            for name in sorted(files):
+                if name.endswith(".svg"):
+                    path = os.path.join(d, name)
+                    z.write(path, os.path.relpath(path, out))
 
 
 def main():

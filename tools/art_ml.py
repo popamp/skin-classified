@@ -1,21 +1,12 @@
-"""The media library's own pictures: its name on the title bar and its menu button, drawn as the playlist's are."""
+"""The media library's own pictures: its menu button, drawn as the playlist's are, the display under its title and the band over its bottom."""
 from art_bar import COLON, colours, moved
 from art_main import TRANSPORT_WELLS, wells
-from art_parts import BLACK, small_button, span_label
-from art_pl import STRIPS, TITLE_SPAN, TITLE_TEXT, button_with_word, grip, title_tile, top_right
-from lettering import fitted_cap, spaced_like
+from art_parts import BLACK, span_label
+from art_pl import button_with_word, grip
+from lettering import fitted_cap
 
-TITLE = "MEDIA LIBRARY"
 # The List button's place in the playlist sheet; the library's menu button is that button with another word
 MENU_AT, MENU_WORD = (232, 81, 22, 15), "Menu"
-TITLE_AT = (26, 0, 100, 41)  # the playlist's name plate, focused and (21 rows down) not
-
-
-def title(s):
-    """MEDIA LIBRARY on the plate, spaced as PLAYLIST EDITOR is."""
-    span = spaced_like(TITLE, TITLE_TEXT, *TITLE_SPAN)
-    for y, active in STRIPS:
-        title_tile(s, y, active, TITLE, span)
 
 
 def menu(s):
@@ -25,7 +16,7 @@ def menu(s):
 
 
 # name: (the drawing's place in the playlist sheet, how it is drawn)
-PICTURES = {"title": (TITLE_AT, title), "menu": (MENU_AT, menu)}
+PICTURES = {"menu": (MENU_AT, menu)}
 
 
 # --- the display under the title and the band with the position bar over the bottom pieces ------------------
@@ -114,12 +105,6 @@ def transport(s):
         wells(s, TRANSPORT_WELLS)
 
 
-def max_pressed(s):
-    """Maximize held down, as the playlist's pressed title buttons are."""
-    s.rect(61, 42, 10, 9, BLACK)
-    small_button(s, 62, 43, 8, 7, "max")
-
-
 def bottom_tile(s):
     """The playlist's middle tile's gradient, which the bottom's corners continue so their bevels join it."""
     return s.vgrad(72, 38, 185, 10, sy=0)
@@ -139,11 +124,6 @@ def bottom_right(s):
     grip(s)
 
 
-def title_right(s):
-    for y, _ in STRIPS:
-        top_right(s, y, "max")
-
-
 # name: (width, height, how it is drawn), on the main sheet
 STRIP_PICTURES = {
     "strip-left": (STRIP_LEFT, STRIP_H, strip_left),
@@ -154,4 +134,4 @@ STRIP_PICTURES = {
     "seek-right": (STRIP_RIGHT, SEEK_H, lambda s: seek_band(s, STRIP_RIGHT, right=True)),
     "transport": (*TRANSPORT_SIZE, transport),
 }
-PICTURES |= {"title-right": ((153, 0, 25, 41), title_right), "bottom-left": ((0, 72, 6, 38), bottom_left), "bottom-right": ((256, 72, 20, 38), bottom_right), "max-pressed": ((61, 42, 10, 9), max_pressed)}
+PICTURES |= {"bottom-left": ((0, 72, 6, 38), bottom_left), "bottom-right": ((256, 72, 20, 38), bottom_right)}
